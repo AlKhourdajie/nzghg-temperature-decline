@@ -1,0 +1,209 @@
+key,value,unit,statement,source
+n_pathways_c1_c3,259,pathways,AR6 pathways of C1 to C3 that reach net zero GHG emissions by 2100,data/ar6_net_zero_years.csv
+n_pathways_c1,50,pathways,of which in category C1,data/ar6_net_zero_years.csv
+n_pathways_c2,116,pathways,of which in category C2,data/ar6_net_zero_years.csv
+n_pathways_c3,93,pathways,of which in category C3,data/ar6_net_zero_years.csv
+n_models_c1_c3,31,models,model versions behind the pathways of C1 to C3,data/ar6_net_zero_years.csv
+n_families_c1_c3,11,model families,model families behind the pathways of C1 to C3,data/ar6_net_zero_years.csv
+n_pathways_c4_c5,75,pathways,AR6 pathways of C4 and C5 that reach net zero GHG emissions by 2100,data/ar6_net_zero_years.csv
+n_pathways_c4,50,pathways,of which in category C4,data/ar6_net_zero_years.csv
+n_pathways_c5,25,pathways,of which in category C5,data/ar6_net_zero_years.csv
+n_species_year_equal_c1_c3,258,pathways,pathways whose Kyoto gases summed over the FaIR species reach zero in the metadata year,data/ar6_net_zero_years.csv
+n_species_year_later_c1_c3,1,pathways,pathways whose sum over the FaIR species reaches zero one year after the metadata year,data/ar6_net_zero_years.csv
+nz_ghg_year_minimum_c1_c3,2045,year,net zero GHG year of the pathways of C1 to C3: the earliest,data/ar6_net_zero_years.csv
+nz_ghg_year_maximum_c1_c3,2100,year,net zero GHG year of the pathways of C1 to C3: the latest,data/ar6_net_zero_years.csv
+nz_ghg_year_median_c1_c3,2077.0,year,net zero GHG year of the pathways of C1 to C3: median across pathways,data/ar6_net_zero_years.csv
+n_net_negative_ghg_2100_c1_c3,253,pathways,pathways with net negative GHG emissions in the last year of the pathways,data/ar6_emissions_facts.csv
+state_adjustment_median_c1_c3,0.2270914885322037,GtCO2 per year,"adjustment of CO2 from fossil fuels and industry that makes net GHG emissions exactly zero, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_net_co2_median_c1_c3,-6.88293850077344,GtCO2 per year,"net CO2 in the net zero GHG year after the adjustment of CO2 from fossil fuels and industry (held in the frozen case), median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_net_co2_p25_c1_c3,-8.288678580337274,GtCO2 per year,"net CO2 in the net zero GHG year after the adjustment of CO2 from fossil fuels and industry (held in the frozen case), p25 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_net_co2_p75_c1_c3,-5.878851450760809,GtCO2 per year,"net CO2 in the net zero GHG year after the adjustment of CO2 from fossil fuels and industry (held in the frozen case), p75 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_co2_afolu_median_c1_c3,-4.177391654074075,GtCO2 per year,"CO2 from AFOLU in the net zero GHG year, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_co2_afolu_p25_c1_c3,-5.95861556208516,GtCO2 per year,"CO2 from AFOLU in the net zero GHG year, p25 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_co2_afolu_p75_c1_c3,-2.052229010740741,GtCO2 per year,"CO2 from AFOLU in the net zero GHG year, p75 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_land_share_of_net_negative_co2_median_c1_c3,0.5953128404473113,share,"share of the net negative CO2 emissions of the net zero GHG year that the net flux of CO2 from AFOLU supplies, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_land_share_of_net_negative_co2_p25_c1_c3,0.2898921637705816,share,"share of the net negative CO2 emissions of the net zero GHG year that the net flux of CO2 from AFOLU supplies, p25 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_land_share_of_net_negative_co2_p75_c1_c3,0.8952145784408185,share,"share of the net negative CO2 emissions of the net zero GHG year that the net flux of CO2 from AFOLU supplies, p75 across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_residual_ch4_median_c1_c3,4.286691036,GtCO2-eq per year,"residual CH4 emissions in the net zero GHG year, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_residual_n2o_median_c1_c3,1.9164771049384617,GtCO2-eq per year,"residual N2O emissions in the net zero GHG year, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+state_residual_fgases_median_c1_c3,0.3941255289118587,GtCO2-eq per year,"residual emissions of fluorinated gases in the net zero GHG year, median across pathways",data/restricted/derived/ar6_state_at_net_zero.csv
+sulfur_net_zero_year_median_c1_c3,15.99304700205372,Mt SO2 per year,sulfur emissions in the net zero GHG year: median across pathways,data/ar6_case_emissions_summary.csv
+sulfur_absolute_zero_all_100_median,2.297658643,Mt SO2 per year,"sulfur emissions 100 years after the net zero GHG year, absolute zero for all forcers, the 1750 value of the calibration: median across pathways",data/ar6_case_emissions_summary.csv
+join_co2_ffi_step_relative,-0.0128389224118022,share,CO2 FFI: the step relative to the history in 2014,data/ar6_join_2015.csv
+join_co2_afolu_step_relative,-0.3486367666807309,share,CO2 AFOLU: the step relative to the history in 2014,data/ar6_join_2015.csv
+join_ch4_step_relative,0.1181551449397235,share,CH4: the step relative to the history in 2014,data/ar6_join_2015.csv
+join_net_kyoto_ghg_step_relative,-0.0174581129552887,share,net Kyoto GHG (AR6 GWP100): the step relative to the history in 2014,data/ar6_join_2015.csv
+change_frozen_50_median,-0.1267544193701311,degC,"change of warming 50 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_median,-0.2159490531141108,degC,"change of warming 100 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_p25,-0.2370598830960014,degC,"change of warming 100 years after the net zero GHG year, frozen: p25 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_p75,-0.1874894174662503,degC,"change of warming 100 years after the net zero GHG year, frozen: p75 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_p5,-0.2660114862702109,degC,"change of warming 100 years after the net zero GHG year, frozen: p5 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_p95,-0.1617992542006753,degC,"change of warming 100 years after the net zero GHG year, frozen: p95 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_100_typical_p5,-0.4120950487526981,degC,"change of warming 100 years after the net zero GHG year, frozen: member percentile 5, typical pathway",data/ar6_climate_range.csv
+change_frozen_100_typical_p17,-0.3274231750314886,degC,"change of warming 100 years after the net zero GHG year, frozen: member percentile 17, typical pathway",data/ar6_climate_range.csv
+change_frozen_100_typical_p83,-0.0442623152516104,degC,"change of warming 100 years after the net zero GHG year, frozen: member percentile 83, typical pathway",data/ar6_climate_range.csv
+change_frozen_100_typical_p95,0.1437567277388135,degC,"change of warming 100 years after the net zero GHG year, frozen: member percentile 95, typical pathway",data/ar6_climate_range.csv
+change_frozen_200_median,-0.3661581982265819,degC,"change of warming 200 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_frozen_300_median,-0.5204210010441868,degC,"change of warming 300 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_frozen_0_50_median,-0.0253508838740262,degC per decade,"rate of change 0 to 50 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_frozen_50_100_median,-0.0168177322907881,degC per decade,"rate of change 50 to 100 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_frozen_100_150_median,-0.0164624745195562,degC per decade,"rate of change 100 to 150 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_frozen_150_200_median,-0.0162626667456193,degC per decade,"rate of change 150 to 200 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_frozen_200_300_median,-0.0153271309354088,degC per decade,"rate of change 200 to 300 years after the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_median,-0.4363212531263178,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_p25,-0.4729063930836591,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: p25 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_p75,-0.4029822972687808,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: p75 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_p5,-0.5056270878423345,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: p5 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_p95,-0.3641463829712434,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: p95 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_typical_p5,-0.6828903610056097,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: member percentile 5, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_kyoto_100_typical_p17,-0.5729851037263871,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: member percentile 17, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_kyoto_100_typical_p83,-0.279837710098787,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: member percentile 83, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_kyoto_100_typical_p95,-0.0998495595021686,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: member percentile 95, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_kyoto_200_median,-0.6396543383598328,degC,"change of warming 200 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_300_median,-0.722857269373807,degC,"change of warming 300 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_median,-0.3549296747554433,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_p25,-0.3783647634766318,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: p25 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_p75,-0.3279157037084753,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: p75 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_p5,-0.4150395504452966,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: p5 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_p95,-0.2861913114786148,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: p95 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_typical_p17,-0.4785125492377713,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: member percentile 17, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_all_100_typical_p83,-0.185870701616461,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: member percentile 83, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_all_100_typical_p5,-0.5732771488753231,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: member percentile 5, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_all_100_typical_p95,0.0076107756658027,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: member percentile 95, typical pathway",data/ar6_climate_range.csv
+change_absolute_zero_all_200_median,-0.5536775426431135,degC,"change of warming 200 years after the net zero GHG year, absolute zero for all forcers: median across pathways",data/ar6_metrics_summary.csv
+change_absolute_zero_all_300_median,-0.6334627975117075,degC,"change of warming 300 years after the net zero GHG year, absolute zero for all forcers: median across pathways",data/ar6_metrics_summary.csv
+change_frozen_100_minimum,-0.3029788840900768,degC,"change of warming 100 years after the net zero GHG year, frozen: smallest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_frozen_100_maximum,-0.1322892579165372,degC,"change of warming 100 years after the net zero GHG year, frozen: largest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_minimum,-0.5786390548402612,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: smallest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_absolute_zero_kyoto_100_maximum,-0.2863367226990786,degC,"change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: largest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_minimum,-0.5133730796250431,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: smallest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_absolute_zero_all_100_maximum,-0.1956736770543186,degC,"change of warming 100 years after the net zero GHG year, absolute zero for all forcers: largest value across pathways of the best estimates (the full range)",data/ar6_metrics_summary.csv
+change_net_zero_co2_100_median,0.039595977826552,degC,"change of warming 100 years after the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_net_zero_co2_100_p25,0.0059489932927216,degC,"change of warming 100 years after the net zero GHG year, net zero CO2 with other emissions held: p25 across pathways of the best estimates",data/ar6_metrics_summary.csv
+change_net_zero_co2_100_p75,0.081128873608329,degC,"change of warming 100 years after the net zero GHG year, net zero CO2 with other emissions held: p75 across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_absolute_zero_kyoto_0_50_median,-0.0406131885268471,degC per decade,"rate of change 0 to 50 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_absolute_zero_kyoto_50_100_median,-0.0449683915485035,degC per decade,"rate of change 50 to 100 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+rate_absolute_zero_kyoto_200_300_median,-0.0073420329527421,degC per decade,"rate of change 200 to 300 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_metrics_summary.csv
+difference_frozen_minus_net_zero_co2_100_median,-0.2515520534732125,degC,"change after 100 years, frozen minus net zero CO2 with other emissions held, per pathway of the best estimates: median across pathways",data/ar6_metrics_by_pathway.csv
+peak_to_net_zero_change_median,-0.0338716398585925,degC,"change from the peak to the net zero GHG year, best estimate [degC]: median across pathways",data/ar6_metrics_summary.csv
+peak_to_net_zero_years_median,11.0,years,"years from the peak to the net zero GHG year, best estimate: median across pathways",data/ar6_metrics_summary.csv
+peak_year_median,2063.5,year,"year of the best-estimate peak of warming, frozen case: median across pathways",data/ar6_metrics_by_pathway.csv
+peak_year_p25,2058.0,year,"year of the best-estimate peak of warming, frozen case: 25th percentile across pathways",data/ar6_metrics_by_pathway.csv
+peak_year_p75,2070.5,year,"year of the best-estimate peak of warming, frozen case: 75th percentile across pathways",data/ar6_metrics_by_pathway.csv
+n_pathways_warmer_at_p95_frozen_100,252,pathways,"pathways whose 95th member percentile of the change after 100 years is above zero, frozen case",data/ar6_metrics_by_pathway.csv
+years_frozen_from_net_zero_0p2_median,91.0,years,"years needed to cool by 0.2 degC from the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_net_zero_0p3_median,154.0,years,"years needed to cool by 0.3 degC from the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_net_zero_0p3_p25,132.0,years,"years needed to cool by 0.3 degC from the net zero GHG year, frozen: p25 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_net_zero_0p3_p75,175.0,years,"years needed to cool by 0.3 degC from the net zero GHG year, frozen: p75 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_net_zero_0p4_median,225.0,years,"years needed to cool by 0.4 degC from the net zero GHG year, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p2_median,82.0,years,"years needed to cool by 0.2 degC from the peak, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p3_median,135.0,years,"years needed to cool by 0.3 degC from the peak, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p3_p25,121.0,years,"years needed to cool by 0.3 degC from the peak, frozen: p25 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p3_p75,149.0,years,"years needed to cool by 0.3 degC from the peak, frozen: p75 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p3_typical_p17,79.0,years,"years needed to cool by 0.3 degC from the peak, frozen: member percentile 17 of the typical pathway",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p3_typical_p83,224.0,years,"years needed to cool by 0.3 degC from the peak, frozen: member percentile 83 of the typical pathway",data/ar6_years_to_cool.csv
+years_frozen_from_peak_0p4_median,187.0,years,"years needed to cool by 0.4 degC from the peak, frozen: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+share_cooling_frozen_100_typical,0.868,share,"share of members cooler than in the net zero GHG year after 100 years, frozen: typical pathway",data/ar6_share_cooling.csv
+years_absolute_zero_kyoto_from_net_zero_0p2_median,50.0,years,"years needed to cool by 0.2 degC from the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_net_zero_0p3_median,72.0,years,"years needed to cool by 0.3 degC from the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_net_zero_0p4_median,93.0,years,"years needed to cool by 0.4 degC from the net zero GHG year, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p2_median,54.0,years,"years needed to cool by 0.2 degC from the peak, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p3_median,75.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p3_p25,71.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for the Kyoto gases: p25 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p3_p75,80.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for the Kyoto gases: p75 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p3_typical_p17,57.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for the Kyoto gases: member percentile 17 of the typical pathway",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p3_typical_p83,100.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for the Kyoto gases: member percentile 83 of the typical pathway",data/ar6_years_to_cool.csv
+years_absolute_zero_kyoto_from_peak_0p4_median,96.0,years,"years needed to cool by 0.4 degC from the peak, absolute zero for the Kyoto gases: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+share_cooling_absolute_zero_kyoto_100_typical,0.974,share,"share of members cooler than in the net zero GHG year after 100 years, absolute zero for the Kyoto gases: typical pathway",data/ar6_share_cooling.csv
+years_absolute_zero_all_from_peak_0p3_median,90.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for all forcers: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_all_from_peak_0p2_median,63.0,years,"years needed to cool by 0.2 degC from the peak, absolute zero for all forcers: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_all_from_peak_0p3_p25,82.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for all forcers: p25 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_all_from_peak_0p3_p75,95.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for all forcers: p75 across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_absolute_zero_all_from_peak_0p3_typical_p17,65.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for all forcers: member percentile 17, typical pathway",data/ar6_years_to_cool.csv
+years_absolute_zero_all_from_peak_0p3_typical_p83,125.0,years,"years needed to cool by 0.3 degC from the peak, absolute zero for all forcers: member percentile 83, typical pathway",data/ar6_years_to_cool.csv
+share_cooling_absolute_zero_all_100_typical,0.948,share,"share of members cooler than in the net zero GHG year after 100 years, absolute zero for all forcers: typical pathway",data/ar6_share_cooling.csv
+years_net_zero_co2_from_net_zero_0p1_median,inf,years,"years needed to cool by 0.1 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_net_zero_0p2_median,inf,years,"years needed to cool by 0.2 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_net_zero_0p3_median,inf,years,"years needed to cool by 0.3 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_net_zero_0p4_median,inf,years,"years needed to cool by 0.4 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_net_zero_0p5_median,inf,years,"years needed to cool by 0.5 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_net_zero_0p6_median,inf,years,"years needed to cool by 0.6 degC from the net zero GHG year, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p1_median,inf,years,"years needed to cool by 0.1 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p2_median,inf,years,"years needed to cool by 0.2 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p3_median,inf,years,"years needed to cool by 0.3 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p4_median,inf,years,"years needed to cool by 0.4 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p5_median,inf,years,"years needed to cool by 0.5 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+years_net_zero_co2_from_peak_0p6_median,inf,years,"years needed to cool by 0.6 degC from the peak, net zero CO2 with other emissions held: median across pathways of the best estimates",data/ar6_years_to_cool.csv
+response_balancing_removals_100_median,0.3900313492622708,degC per 1000 GtCO2,"cooling per 1000 GtCO2 of the net negative CO2 emissions of the frozen case (the removals that balance the residual emissions), 100 years after the net zero GHG year: median across pathways of the best estimates",data/ar6_response_to_removals.csv
+response_balancing_removals_50_median,0.3875558732376835,degC per 1000 GtCO2,"cooling per 1000 GtCO2 of the net negative CO2 emissions of the frozen case, 50 years after the net zero GHG year: median across pathways of the best estimates",data/ar6_response_to_removals.csv
+response_balancing_removals_200_median,0.391466365278818,degC per 1000 GtCO2,"cooling per 1000 GtCO2 of the net negative CO2 emissions of the frozen case, 200 years after the net zero GHG year: median across pathways of the best estimates",data/ar6_response_to_removals.csv
+response_balancing_removals_100_pathways,259,pathways,"pathways with net CO2 below -1 GtCO2 per year in the frozen case, the pathways of the response to its net negative CO2 emissions",data/ar6_response_to_removals.csv
+cumulative_net_co2_frozen_100_median,-688.8548390908654,GtCO2,"cumulative net CO2 over the 100 years from the net zero GHG year, frozen: median across pathways",data/restricted/derived/ar6_case_cumulative_co2.csv
+tcre_central,0.45,degC per 1000 GtCO2,"AR6 TCRE, central (IPCC, 2021)",data/ar6_response_to_removals.csv
+tcre_central_removal_per_0p1,222.22222222222223,GtCO2,"removal needed for 0.1 degC under the AR6 TCRE, central",data/ar6_response_to_removals.csv
+tcre_likely_low,0.27,degC per 1000 GtCO2,"AR6 TCRE, likely low (IPCC, 2021)",data/ar6_response_to_removals.csv
+tcre_likely_low_removal_per_0p1,370.3703703703703,GtCO2,"removal needed for 0.1 degC under the AR6 TCRE, likely low",data/ar6_response_to_removals.csv
+tcre_likely_high,0.63,degC per 1000 GtCO2,"AR6 TCRE, likely high (IPCC, 2021)",data/ar6_response_to_removals.csv
+tcre_likely_high_removal_per_0p1,158.73015873015876,GtCO2,"removal needed for 0.1 degC under the AR6 TCRE, likely high",data/ar6_response_to_removals.csv
+emulator_tcre_p50,0.3759769443330834,degC per 1000 GtCO2,"TCRE of the emulator at 1,000 GtC, median of its 500 members",data/ar6_response_to_removals.csv
+present_co2_emissions,42.339767707,GtCO2 per year,"CO2 emissions (energy, industrial processes and AFOLU) in the last year of the calibration's history",data/ar6_years_to_reverse_co2_emissions.csv
+years_of_co2_emissions_per_0p1_ar6_central,5.248546089341969,years,"years of CO2 emissions at the present rate that add 0.1 degC, central AR6 TCRE",data/ar6_years_to_reverse_co2_emissions.csv
+years_to_reverse_1_year_of_co2_frozen_emulator_median_median,7.371542619285619,years,"years of decline in the frozen case that reverse the warming from one year of CO2 emissions at the present rate, TCRE of the emulator (median): median across pathways",data/ar6_years_to_reverse_co2_emissions.csv
+years_to_reverse_1_year_of_co2_absolute_zero_kyoto_emulator_median_median,3.648407308190837,years,"years of decline in the absolute zero case for the Kyoto gases that reverse the warming from one year of CO2 emissions at the present rate, TCRE of the emulator (median): median across pathways",data/ar6_years_to_reverse_co2_emissions.csv
+warming_per_year_of_present_co2_emissions_ar6_central,0.01905289546815,degC per year,"warming per year of CO2 emissions at the present rate, TCRE AR6 central",data/ar6_years_to_reverse_co2_emissions.csv
+n_pathways_with_storage_data,259,pathways,pathways of C1 to C3 that report geological storage,data/restricted/derived/ar6_geological_storage_by_pathway.csv
+storage_cumulative_to_net_zero_median,386.0649751861727,GtCO2,cumulative geological storage from 2020 to the net zero GHG year: median across pathways,data/ar6_geological_storage_summary.csv
+storage_cumulative_to_net_zero_p25,266.81752364525187,GtCO2,cumulative geological storage from 2020 to the net zero GHG year: p25 across pathways,data/ar6_geological_storage_summary.csv
+storage_cumulative_to_net_zero_p75,487.7735449942448,GtCO2,cumulative geological storage from 2020 to the net zero GHG year: p75 across pathways,data/ar6_geological_storage_summary.csv
+storage_in_net_zero_year_median,14.97358588,GtCO2 per year,geological storage in the net zero GHG year [Gt CO2/yr]: median across pathways,data/ar6_geological_storage_summary.csv
+storage_in_net_zero_year_p5,6.519462646,GtCO2 per year,geological storage in the net zero GHG year [Gt CO2/yr]: p5 across pathways,data/ar6_geological_storage_summary.csv
+storage_in_net_zero_year_p95,27.160577563556597,GtCO2 per year,geological storage in the net zero GHG year [Gt CO2/yr]: p95 across pathways,data/ar6_geological_storage_summary.csv
+storage_absolute_zero_at_end_median,1161.1561675623989,GtCO2,absolute zero: cumulative storage at the end of the decline [Gt CO2]: median across pathways,data/ar6_geological_storage_summary.csv
+storage_composition_share_of_beccs_and_direct_air_capture_in_the_storage_median,0.683234264596602,share,share of BECCS and direct air capture in the storage (pathways that report the biomass branch): median across pathways,data/ar6_geological_storage_summary.csv
+storage_over_net_co2_removal_ratio_of_medians,2.1754641390907983,ratio,median geological storage in the net zero GHG year over the median net CO2 removal of the frozen case,data/ar6_geological_storage_summary.csv
+storage_years_frozen_limit_median,69.0,years,"years after the net zero GHG year until cumulative geological storage reaches the risk-based limit, frozen: median across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_limit_p25,52.0,years,"years after the net zero GHG year until cumulative geological storage reaches the risk-based limit, frozen: p25 across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_limit_p75,115.0,years,"years after the net zero GHG year until cumulative geological storage reaches the risk-based limit, frozen: p75 across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_limit_p5,25.0,years,"years after the net zero GHG year until cumulative geological storage reaches the risk-based limit, frozen: p5 across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_limit_p95,198.0,years,"years after the net zero GHG year until cumulative geological storage reaches the risk-based limit, frozen: p95 across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_range_low_median,58.0,years,"years after the net zero GHG year until cumulative geological storage reaches the range of the limit, low, frozen: median across pathways",data/ar6_geological_storage_summary.csv
+storage_years_frozen_range_high_median,151.0,years,"years after the net zero GHG year until cumulative geological storage reaches the range of the limit, high, frozen: median across pathways",data/ar6_geological_storage_summary.csv
+storage_share_below_absolute_zero_limit,0.7722007722007722,share,"share of pathways whose cumulative geological storage stays below the risk-based limit, absolute zero",data/ar6_geological_storage_summary.csv
+storage_share_below_absolute_zero_range_low,0.6486486486486487,share,"share of pathways whose cumulative geological storage stays below the range of the limit, low, absolute zero",data/ar6_geological_storage_summary.csv
+storage_share_below_absolute_zero_range_high,0.9845559845559846,share,"share of pathways whose cumulative geological storage stays below the range of the limit, high, absolute zero",data/ar6_geological_storage_summary.csv
+ecs_p5,1.9936003408669956,degC,"ECS of the 500 members of the calibration, percentile 5",data/fair_calibration_ecs_tcr_summary.csv
+ecs_p17,2.37419645020266,degC,"ECS of the 500 members of the calibration, percentile 17",data/fair_calibration_ecs_tcr_summary.csv
+ecs_p50,3.174999987812693,degC,"ECS of the 500 members of the calibration, percentile 50",data/fair_calibration_ecs_tcr_summary.csv
+ecs_p83,4.443874876516999,degC,"ECS of the 500 members of the calibration, percentile 83",data/fair_calibration_ecs_tcr_summary.csv
+ecs_p95,5.710157027482652,degC,"ECS of the 500 members of the calibration, percentile 95",data/fair_calibration_ecs_tcr_summary.csv
+two_largest_families,REMIND and MESSAGE,text,the two model families with the most pathways,data/ar6_net_zero_years.csv
+two_largest_families_share,0.5598455598455598,share,share of the pathways that the two largest model families supply,data/ar6_net_zero_years.csv
+hold_bc_n_below_in_net_zero_year_c1_c3,96.0,pathways,"pathways with BC below its 1750 value in the net zero GHG year, all model families, ar6_c1_c3",data/ar6_bc_oc_hold_by_family.csv
+hold_oc_n_below_in_net_zero_year_c1_c3,133.0,pathways,"pathways with OC below its 1750 value in the net zero GHG year, all model families, ar6_c1_c3",data/ar6_bc_oc_hold_by_family.csv
+hold_bc_n_below_in_net_zero_year_message,47,pathways,pathways of the model family MESSAGE with BC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+hold_oc_n_below_in_net_zero_year_message,68,pathways,pathways of the model family MESSAGE with OC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+hold_bc_n_below_in_net_zero_year_poles,18,pathways,pathways of the model family POLES with BC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+hold_oc_n_below_in_net_zero_year_poles,21,pathways,pathways of the model family POLES with OC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+hold_bc_n_below_in_net_zero_year_witch,26,pathways,pathways of the model family WITCH with BC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+hold_oc_n_below_in_net_zero_year_witch,25,pathways,pathways of the model family WITCH with OC below its 1750 value in the net zero GHG year,data/ar6_bc_oc_hold_by_family.csv
+emulator_tcre_at_1_000_gtc_own_run_degc_per_1000_gtco2_p17,0.3173911202169802,degC per 1000 GtCO2,"TCRE at 1,000 GtC (1pctCO2 run of this notebook, degC per 1000 GtCO2): percentile 17 across the members",data/fair_tcre_zec.csv
+emulator_tcre_at_1_000_gtc_own_run_degc_per_1000_gtco2_p50,0.3759769443330834,degC per 1000 GtCO2,"TCRE at 1,000 GtC (1pctCO2 run of this notebook, degC per 1000 GtCO2): percentile 50 across the members",data/fair_tcre_zec.csv
+emulator_tcre_at_1_000_gtc_own_run_degc_per_1000_gtco2_p83,0.4474603530186227,degC per 1000 GtCO2,"TCRE at 1,000 GtC (1pctCO2 run of this notebook, degC per 1000 GtCO2): percentile 83 across the members",data/fair_tcre_zec.csv
+emulator_zero_emissions_commitment_100_years_after_net_zero_co2_zero_emissions_run_degc_p5,-0.2517218671144468,degC,"zero emissions commitment 100 years after net zero CO2 emissions (zero emissions after 1,000 GtC of 1pctCO2, degC): percentile 5 across the members",data/fair_tcre_zec.csv
+emulator_zero_emissions_commitment_100_years_after_net_zero_co2_zero_emissions_run_degc_p50,-0.0313564228058342,degC,"zero emissions commitment 100 years after net zero CO2 emissions (zero emissions after 1,000 GtC of 1pctCO2, degC): percentile 50 across the members",data/fair_tcre_zec.csv
+emulator_zero_emissions_commitment_100_years_after_net_zero_co2_zero_emissions_run_degc_p95,0.5317356986221571,degC,"zero emissions commitment 100 years after net zero CO2 emissions (zero emissions after 1,000 GtC of 1pctCO2, degC): percentile 95 across the members",data/fair_tcre_zec.csv
+emulator_zero_emissions_commitment_100_years_after_net_zero_co2_zero_emissions_run_degc_share_below_zero,0.556,share,"zero emissions commitment 100 years after net zero CO2 emissions (zero emissions after 1,000 GtC of 1pctCO2, degC): share of members below zero",data/fair_tcre_zec.csv
+paired_absolute_zero_kyoto_minus_frozen_100_median,-0.2346110777421434,degC,"absolute zero for the Kyoto gases minus frozen, member by member, 100 years after the net zero GHG year: median across pathways of the best estimates",data/ar6_paired_differences.csv
+paired_absolute_zero_kyoto_minus_frozen_100_typical_p5,-0.3505312193523755,degC,"absolute zero for the Kyoto gases minus frozen, member by member, 100 years after the net zero GHG year: member percentile 5 of the typical pathway",data/ar6_paired_differences.csv
+paired_absolute_zero_kyoto_minus_frozen_100_typical_p95,-0.1578124677593057,degC,"absolute zero for the Kyoto gases minus frozen, member by member, 100 years after the net zero GHG year: member percentile 95 of the typical pathway",data/ar6_paired_differences.csv
+paired_absolute_zero_kyoto_minus_frozen_100_share_negative,1.0,share,"absolute zero for the Kyoto gases minus frozen, member by member, 100 years after the net zero GHG year: share of the pathway-member pairs with a negative difference",data/ar6_paired_differences.csv
+paired_absolute_zero_all_minus_absolute_zero_kyoto_100_median,0.0794047550721601,degC,"absolute zero for all forcers minus absolute zero for the Kyoto gases, member by member, 100 years after the net zero GHG year: median across pathways of the best estimates",data/ar6_paired_differences.csv
+c4_c5_change_frozen_50_median,-0.1410844055089082,degC,"C4 and C5: change of warming 50 years after the net zero GHG year, frozen: median across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_change_frozen_100_median,-0.2270684838294983,degC,"C4 and C5: change of warming 100 years after the net zero GHG year, frozen: median across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_change_frozen_100_p25,-0.2794645645401694,degC,"C4 and C5: change of warming 100 years after the net zero GHG year, frozen: p25 across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_change_frozen_100_p75,-0.2127022553573954,degC,"C4 and C5: change of warming 100 years after the net zero GHG year, frozen: p75 across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_change_frozen_300_median,-0.577615575356917,degC,"C4 and C5: change of warming 300 years after the net zero GHG year, frozen: median across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_years_frozen_from_peak_0p2_median,74.0,years,"C4 and C5: years needed to cool by 0.2 degC from the peak, frozen: median across pathways",data/ar6_c4_c5_years_to_cool.csv
+c4_c5_years_frozen_from_peak_0p4_median,176.0,years,"C4 and C5: years needed to cool by 0.4 degC from the peak, frozen: median across pathways",data/ar6_c4_c5_years_to_cool.csv
+c4_c5_change_absolute_zero_kyoto_100_median,-0.4778830734166231,degC,"C4 and C5: change of warming 100 years after the net zero GHG year, absolute zero for the Kyoto gases: median across pathways",data/ar6_c4_c5_metrics_summary.csv
+c4_c5_change_absolute_zero_all_100_median,-0.4118499972603539,degC,"C4 and C5: change of warming 100 years after the net zero GHG year, absolute zero for all forcers: median across pathways",data/ar6_c4_c5_metrics_summary.csv

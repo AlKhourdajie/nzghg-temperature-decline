@@ -1,0 +1,53 @@
+# The AR6 harmonisation and infilling run in this environment (climate-assessment workflow, Kikstra et al., 2022).
+# AR6 is the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (IPCC). Harmonisation adjusts
+# emissions to a common historical level in a base year. Infilling adds the species that a model leaves out.
+# The versions used in AR6 (Kikstra et al., 2022) are aneris 0.3.1, silicone 1.2.1, openscm-runner 0.9.1 and
+# climate-assessment 0.1.1. climate-assessment 0.1.1 pins its own dependencies on the Python Package Index (PyPI)
+# (aneris-iamc==0.3.1, silicone==1.2.1, openscm-runner==0.9.1, pyam-iamc==1.4.0, scmdata==0.14.0,
+# openscm-units==0.5.0, fair==1.6.2, pymagicc==2.1.3). pyam-iamc 1.4.0 needs python < 3.11 and pint < 0.19.
+# The compiled packages below therefore come from conda-forge at their spring 2022 versions, the period of these
+# releases. This environment is kept separate from the repository's environment.yml because the versions conflict.
+# globalwarmingpotentials is pinned to 0.9.3. Version 0.11.1 lists gases that openscm-units 0.5.0 leaves undefined,
+# which stops the unit conversion.
+# This environment has a known fault. With llvm-openmp 23.1.4, multi-threaded calls of MKL (a library of linear
+# algebra routines) stop Python on Windows. The AR6 workflow makes no such call (README).
+# Create with:  conda env create -f environment.yml
+name: nzghg-infilling
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9
+  - numpy=1.22
+  - pandas=1.4
+  - scipy=1.8
+  - matplotlib=3.5
+  - xarray=2022.3
+  - cftime
+  - pint=0.18
+  - pyyaml
+  - openpyxl
+  - xlrd=2.0
+  - pyomo=6.4
+  - seaborn=0.11
+  - tqdm
+  - joblib
+  - click
+  - requests
+  - pooch
+  - ipykernel
+  - papermill
+  - nbconvert
+  - pip
+  - pip:
+    - climate-assessment==0.1.1
+    - aneris-iamc==0.3.1
+    - silicone==1.2.1
+    - openscm-runner==0.9.1
+    - pyam-iamc==1.4.0
+    - scmdata==0.14.0
+    - openscm-units==0.5.0
+    # climate-assessment leaves globalwarmingpotentials unpinned. The newest release of globalwarmingpotentials for
+    # python 3.9 (0.11.1) lists gases unknown to openscm-units 0.5.0 ("'CH2Br2' is not defined in the unit registry",
+    # 3 November 2026). 0.9.3 (17 March 2022) is the last release before climate-assessment 0.1.1.
+    - globalwarmingpotentials==0.9.3

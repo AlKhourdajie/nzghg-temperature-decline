@@ -1,0 +1,373 @@
+quantity,case,pathway set,weighting,pathways,median,p25,p75,p5,p95,minimum,maximum,pathways beyond the search
+"change after 50 years, best estimate [degC]",frozen,C1 to C3,unweighted,259,-0.1267544193701311,-0.13948162983764292,-0.1035536243156954,-0.15423485690897168,-0.08271573890339257,-0.18573231588710437,-0.05696005712855945,
+"change after 100 years, best estimate [degC]",frozen,C1 to C3,unweighted,259,-0.21594905311411083,-0.23705988309600146,-0.18748941746625036,-0.2660114862702109,-0.1617992542006753,-0.3029788840900768,-0.13228925791653723,
+"change after 200 years, best estimate [degC]",frozen,C1 to C3,unweighted,259,-0.3661581982265819,-0.42831473187966784,-0.33408906513994396,-0.5262708799405531,-0.2874389363960787,-0.5734145614233884,-0.23018757321617822,
+"change after 300 years, best estimate [degC]",frozen,C1 to C3,unweighted,259,-0.5204210010441868,-0.6176278997551311,-0.46111863851547247,-0.7986380219459533,-0.4168305350975557,-0.896848822181875,-0.3098477721214294,
+"rate 0 to 50 years, best estimate [degC per decade]",frozen,C1 to C3,unweighted,259,-0.025350883874026217,-0.027896325967528585,-0.02071072486313908,-0.030846971381794337,-0.016543147780678513,-0.037146463177420874,-0.01139201142571189,
+"rate 50 to 100 years, best estimate [degC per decade]",frozen,C1 to C3,unweighted,259,-0.016817732290788135,-0.020436505566943784,-0.015260748429731897,-0.025712023431604527,-0.014170246937058192,-0.02840004075657236,-0.010701569102027176,
+"rate 100 to 150 years, best estimate [degC per decade]",frozen,C1 to C3,unweighted,259,-0.0164624745195562,-0.020521552996201932,-0.014188645644621405,-0.02689597996798427,-0.01258933408693835,-0.03104098818518898,-0.009143509648062964,
+"rate 150 to 200 years, best estimate [degC per decade]",frozen,C1 to C3,unweighted,259,-0.01626266674561936,-0.020500289310108534,-0.013524387099526147,-0.02749784854325381,-0.01186917532574048,-0.03198971043933522,-0.008091059598055773,
+"rate 200 to 300 years, best estimate [degC per decade]",frozen,C1 to C3,unweighted,259,-0.015327130935408849,-0.01957382790066979,-0.01221319816329263,-0.02696250582283194,-0.010260729681361803,-0.03227703625505622,-0.006863789395852521,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,38.0,33.0,48.0,28.0,61.0,23.0,79.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,91.0,81.0,107.0,71.0,127.0,57.0,166.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,154.0,132.0,175.0,113.0,210.0,99.0,286.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,225.0,183.0,254.0,151.0,288.0,141.0,inf,1.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,289.0,237.0,329.0,190.0,388.0,176.0,inf,10.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,348.0,291.0,inf,227.0,inf,209.0,inf,80.0
+"years to cool by 0.1 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,39.0,33.0,49.0,29.0,59.0,23.0,66.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,82.0,73.0,96.0,63.0,118.0,49.0,130.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,135.0,121.0,149.0,106.0,181.0,89.0,218.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,187.0,164.0,210.0,143.0,248.0,127.0,325.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,254.0,215.0,281.0,178.0,336.0,166.0,inf,4.0
+"years to cool by 0.6 degC from the peak, best estimate",frozen,C1 to C3,unweighted,259,314.0,262.0,367.0,214.0,inf,196.0,inf,19.0
+"change from the peak to the net zero GHG year, best estimate [degC]",frozen,C1 to C3,unweighted,259,-0.03387163985859254,-0.05162606456063007,-0.02140261368318036,-0.07431515021757648,-0.012292029099030835,-0.1511296033859254,-0.0072707642208446055,
+"years from the peak to the net zero GHG year, best estimate",frozen,C1 to C3,unweighted,259,11.0,6.0,15.0,-1.0999999999999996,25.099999999999994,-4.0,46.0,
+"change after 50 years, best estimate [degC]",frozen,C1,unweighted,50,-0.11504886367104267,-0.13816584917632013,-0.09417412768710748,-0.15967549166896136,-0.07935370586135165,-0.18573231588710437,-0.05696005712855945,
+"change after 100 years, best estimate [degC]",frozen,C1,unweighted,50,-0.21886542303995657,-0.23736879906871106,-0.17002166401256216,-0.2571009738878771,-0.14677611210129482,-0.28781772201711475,-0.13228925791653723,
+"change after 200 years, best estimate [degC]",frozen,C1,unweighted,50,-0.3688745281913063,-0.4281865988265385,-0.31834393468770117,-0.5150597065687179,-0.25028961544687095,-0.5472863777117296,-0.23018757321617822,
+"change after 300 years, best estimate [degC]",frozen,C1,unweighted,50,-0.5201965394345197,-0.6115575365044854,-0.45385135439309204,-0.7915317494083535,-0.33499787151813504,-0.8509007258848711,-0.3098477721214294,
+"rate 0 to 50 years, best estimate [degC per decade]",frozen,C1,unweighted,50,-0.023009772734208535,-0.02763316983526403,-0.018834825537421496,-0.03193509833379227,-0.01587074117227033,-0.037146463177420874,-0.01139201142571189,
+"rate 50 to 100 years, best estimate [degC per decade]",frozen,C1,unweighted,50,-0.017261269417676063,-0.020481702956286332,-0.015323967147957192,-0.025601246248592037,-0.011906040554696868,-0.02717585672031746,-0.010701569102027176,
+"rate 100 to 150 years, best estimate [degC per decade]",frozen,C1,unweighted,50,-0.01663579344749451,-0.019299101964993903,-0.01433647098866376,-0.027333930839191778,-0.010287392952225421,-0.029306882619857776,-0.009143509648062964,
+"rate 150 to 200 years, best estimate [degC per decade]",frozen,C1,unweighted,50,-0.016093913804401047,-0.018689750947735524,-0.013549050011418096,-0.02793581420725041,-0.009218249375169931,-0.029969147660515526,-0.008091059598055773,
+"rate 200 to 300 years, best estimate [degC per decade]",frozen,C1,unweighted,50,-0.015236872570081189,-0.018283739753744817,-0.012323512949726797,-0.028001939749175857,-0.00816211644898761,-0.030420873652804978,-0.006863789395852521,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,43.0,33.0,55.0,26.0,62.0,23.0,79.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,87.0,81.0,119.0,70.0,150.0,57.0,166.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,154.0,129.0,187.0,117.0,266.0,106.0,286.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,215.0,183.0,270.0,157.0,384.0,151.0,inf,1.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,287.0,234.0,335.0,193.0,inf,184.0,inf,6.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",frozen,C1,unweighted,50,342.0,294.0,inf,228.0,inf,219.0,inf,16.0
+"years to cool by 0.1 degC from the peak, best estimate",frozen,C1,unweighted,50,44.0,33.0,51.0,29.0,59.0,23.0,66.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",frozen,C1,unweighted,50,83.0,76.0,103.0,61.0,123.0,49.0,130.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",frozen,C1,unweighted,50,133.0,119.0,159.0,106.0,205.0,91.0,218.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",frozen,C1,unweighted,50,189.0,163.0,227.0,146.0,308.0,140.0,323.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",frozen,C1,unweighted,50,250.0,215.0,301.0,183.0,inf,177.0,inf,3.0
+"years to cool by 0.6 degC from the peak, best estimate",frozen,C1,unweighted,50,310.0,270.0,386.0,218.0,inf,208.0,inf,9.0
+"change from the peak to the net zero GHG year, best estimate [degC]",frozen,C1,unweighted,50,-0.024104671044783144,-0.0461114076050845,-0.019661091945388176,-0.08381911543282594,-0.012210268324071665,-0.1511296033859254,-0.008921493183482787,
+"years from the peak to the net zero GHG year, best estimate",frozen,C1,unweighted,50,9.0,5.0,16.25,-1.0999999999999996,31.92499999999999,-3.0,46.0,
+"change after 50 years, best estimate [degC]",frozen,C2,unweighted,116,-0.1292713988911022,-0.14302308315580536,-0.11123237691142343,-0.1578805229880593,-0.09199394014748652,-0.17879213528199633,-0.07636290246790112,
+"change after 100 years, best estimate [degC]",frozen,C2,unweighted,116,-0.21656340089711273,-0.24526851285587656,-0.1958900866183368,-0.2732694257389416,-0.17519319599325003,-0.3029788840900768,-0.15065545385534107,
+"change after 200 years, best estimate [degC]",frozen,C2,unweighted,116,-0.3683279088952324,-0.4367953552441163,-0.3401398198171096,-0.529155826026743,-0.31079526787454437,-0.5442265678535807,-0.2403637550093911,
+"change after 300 years, best estimate [degC]",frozen,C2,unweighted,116,-0.5216150161894884,-0.6233450269157237,-0.4678954278880899,-0.775971832600507,-0.43663040209900245,-0.8437836847522042,-0.32615511525761,
+"rate 0 to 50 years, best estimate [degC per decade]",frozen,C2,unweighted,116,-0.02585427977822044,-0.028604616631161074,-0.022246475382284685,-0.031576104597611857,-0.0183987880294973,-0.03575842705639927,-0.015272580493580223,
+"rate 50 to 100 years, best estimate [degC per decade]",frozen,C2,unweighted,116,-0.01682966568253258,-0.020118639008565378,-0.015452173894101938,-0.025285016135735954,-0.014534935355186468,-0.026624958081678904,-0.010772868719967943,
+"rate 100 to 150 years, best estimate [degC per decade]",frozen,C2,unweighted,116,-0.016991060972213746,-0.02041104923595082,-0.014198086749423668,-0.025667524066838348,-0.01322737742554057,-0.028593331033533276,-0.009827152165499587,
+"rate 150 to 200 years, best estimate [degC per decade]",frozen,C2,unweighted,116,-0.01698501028797842,-0.01984991160306064,-0.013623521409251476,-0.02578527236526662,-0.012352301586757989,-0.02979322455146096,-0.009226532415910184,
+"rate 200 to 300 years, best estimate [degC per decade]",frozen,C2,unweighted,116,-0.015885152600028304,-0.019322333010760216,-0.012098383361643008,-0.025582362305034283,-0.010869375887242239,-0.029876870187846107,-0.007985342090780077,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,36.0,31.0,45.0,28.0,55.0,25.0,64.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,91.0,79.0,102.0,68.0,118.0,59.0,157.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,152.0,126.0,171.0,108.0,192.0,99.0,275.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,220.0,181.0,248.0,150.0,274.0,141.0,386.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,287.0,231.0,324.0,188.0,356.0,186.0,inf,3.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",frozen,C2,unweighted,116,345.0,283.0,398.0,228.0,inf,221.0,inf,27.0
+"years to cool by 0.1 degC from the peak, best estimate",frozen,C2,unweighted,116,36.0,31.0,46.0,28.0,53.0,25.0,58.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",frozen,C2,unweighted,116,80.0,70.0,91.0,62.0,103.0,53.0,120.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",frozen,C2,unweighted,116,133.0,117.0,142.0,103.0,156.0,89.0,211.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",frozen,C2,unweighted,116,186.0,161.0,206.0,142.0,225.0,127.0,325.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",frozen,C2,unweighted,116,248.0,209.0,273.0,176.0,304.0,168.0,inf,1.0
+"years to cool by 0.6 degC from the peak, best estimate",frozen,C2,unweighted,116,310.0,259.0,356.0,214.0,395.0,201.0,inf,4.0
+"change from the peak to the net zero GHG year, best estimate [degC]",frozen,C2,unweighted,116,-0.03422096642580896,-0.05120546438477261,-0.023677093061533788,-0.06569877402348964,-0.01345616037195374,-0.10887935486706812,-0.009809109297665652,
+"years from the peak to the net zero GHG year, best estimate",frozen,C2,unweighted,116,11.0,6.0,15.0,-0.125,21.25,-3.0,35.0,
+"change after 50 years, best estimate [degC]",frozen,C3,unweighted,93,-0.1251432462172074,-0.13526706803928723,-0.10061835158954968,-0.14653403433886442,-0.07795310345563014,-0.14980408820238977,-0.074554139917547,
+"change after 100 years, best estimate [degC]",frozen,C3,unweighted,93,-0.20546861128373567,-0.22539625384590833,-0.18628594550219446,-0.26310213695872914,-0.16286535046317357,-0.28517570278861315,-0.15289886973120947,
+"change after 200 years, best estimate [degC]",frozen,C3,unweighted,93,-0.3635261004621332,-0.40689332918687304,-0.33011364124038,-0.5259108738465742,-0.29016911224885417,-0.5734145614233884,-0.2673318521542982,
+"change after 300 years, best estimate [degC]",frozen,C3,unweighted,93,-0.49098724126815796,-0.611294069073417,-0.45350587368011464,-0.8026708781719207,-0.42025947137312464,-0.896848822181875,-0.38354579427025537,
+"rate 0 to 50 years, best estimate [degC per decade]",frozen,C3,unweighted,93,-0.025028649243441482,-0.027053413607857447,-0.020123670317909938,-0.029306806867772886,-0.01559062069112603,-0.029960817640477956,-0.0149108279835094,
+"rate 50 to 100 years, best estimate [degC per decade]",frozen,C3,unweighted,93,-0.015907328779047193,-0.020489087971774022,-0.01518379016356033,-0.02584188678047871,-0.014477375420657076,-0.02840004075657236,-0.012939078157598316,
+"rate 100 to 150 years, best estimate [degC per decade]",frozen,C3,unweighted,93,-0.014992032267830612,-0.020778964866291383,-0.014157366752624512,-0.02738185492428867,-0.0138097450949929,-0.03104098818518898,-0.012537618658759388,
+"rate 150 to 200 years, best estimate [degC per decade]",frozen,C3,unweighted,93,-0.014569637992165308,-0.021228892152959644,-0.013528155196796753,-0.027831099575216126,-0.012834047187458389,-0.03198971043933522,-0.011683917045593305,
+"rate 200 to 300 years, best estimate [degC per decade]",frozen,C3,unweighted,93,-0.013518756357106292,-0.02050906961614435,-0.01223976124416697,-0.027201357971538196,-0.01144817471504212,-0.03227703625505622,-0.010263982686129481,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,38.0,34.0,50.0,29.0,61.0,28.0,63.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,96.0,85.0,109.0,77.0,129.0,69.0,139.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,156.0,142.0,177.0,113.0,208.0,106.0,230.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,228.0,197.0,258.0,153.0,286.0,143.0,315.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,306.0,246.0,337.0,191.0,362.0,176.0,inf,1.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",frozen,C3,unweighted,93,381.0,295.0,inf,226.0,inf,209.0,inf,37.0
+"years to cool by 0.1 degC from the peak, best estimate",frozen,C3,unweighted,93,40.0,33.0,51.0,29.0,60.0,28.0,64.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",frozen,C3,unweighted,93,83.0,75.0,98.0,68.0,122.0,60.0,124.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",frozen,C3,unweighted,93,136.0,126.0,148.0,111.0,185.0,101.0,191.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",frozen,C3,unweighted,93,189.0,174.0,213.0,144.0,252.0,133.0,268.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",frozen,C3,unweighted,93,257.0,219.0,287.0,176.0,328.0,166.0,349.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",frozen,C3,unweighted,93,337.0,268.0,374.0,213.0,inf,196.0,inf,6.0
+"change from the peak to the net zero GHG year, best estimate [degC]",frozen,C3,unweighted,93,-0.03712112795222888,-0.051722699945623285,-0.021320684389634637,-0.07851547219536514,-0.007943024418570867,-0.09767257625406434,-0.0072707642208446055,
+"years from the peak to the net zero GHG year, best estimate",frozen,C3,unweighted,93,13.0,7.5,16.0,-3.0,25.0,-4.0,32.0,
+"change after 50 years, best estimate [degC]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.2030659426342356,-0.21536338871175598,-0.18846855786713693,-0.23322749842296947,-0.1655648171901703,-0.2661263725974343,-0.14779130979017785,
+"change after 100 years, best estimate [degC]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.43632125312631787,-0.4729063930836591,-0.4029822972687808,-0.5056270878423345,-0.3641463829712434,-0.5786390548402612,-0.28633672269907867,
+"change after 200 years, best estimate [degC]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.6396543383598328,-0.7074737311764197,-0.5931386148387736,-0.7660015943375502,-0.5364950093356047,-0.8365182822400874,-0.4209264652295546,
+"change after 300 years, best estimate [degC]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.722857269373807,-0.7945935807444833,-0.6667782813310623,-0.8741287128491835,-0.6094949025999415,-0.9342020722952755,-0.4880572828379544,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.04061318852684712,-0.0430726777423512,-0.03769371157342739,-0.046645499684593895,-0.03311296343803406,-0.053225274519486866,-0.02955826195803557,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.04496839154850352,-0.052583560889417486,-0.04076361683281985,-0.05837305182760411,-0.03646360050548205,-0.0652632236480713,-0.026982345364310524,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.027711592479185622,-0.03287207673896443,-0.02576677419922569,-0.03596534989096901,-0.022908476374366087,-0.03888746825131502,-0.017732582850889723,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.01258836117657749,-0.014105283401229157,-0.011977248842065979,-0.01641125586899846,-0.011082865270701308,-0.01736020554195751,-0.009155038270083328,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.007342032952742139,-0.008090584251013673,-0.006940334222533489,-0.009811654334718528,-0.006348212930289182,-0.010389156775041064,-0.005338289791887457,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,27.0,25.0,30.0,22.0,35.0,19.0,36.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,50.0,47.0,53.0,44.0,60.0,38.0,69.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,72.0,68.0,76.0,63.0,84.0,56.0,106.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,93.0,87.0,100.0,81.0,111.0,73.0,175.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,117.0,106.0,134.0,99.0,168.0,89.0,329.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,167.0,134.0,208.0,120.0,289.0,104.0,inf,5.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,32.0,29.0,35.0,25.0,43.0,22.0,49.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,54.0,50.0,58.0,45.0,69.0,39.0,79.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,75.0,71.0,80.0,64.0,93.0,58.0,107.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,96.0,90.0,103.0,83.0,118.0,76.0,138.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,118.0,109.0,129.0,101.0,154.0,92.0,213.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,148.0,132.0,170.0,122.0,233.0,107.0,392.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_kyoto,C1 to C3,unweighted,259,-0.027642461386593875,-0.043155393817208065,-0.01744864203713159,-0.06520565856586816,-0.010119734569029504,-0.14036725326017907,-0.0061478723179211325,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_kyoto,C1 to C3,unweighted,259,11.0,6.0,15.0,-0.09999999999999964,25.099999999999994,-3.0,46.0,
+"change after 50 years, best estimate [degC]",absolute_zero_kyoto,C1,unweighted,50,-0.1986614763736725,-0.21326934072104375,-0.17784923721443513,-0.22485021000558678,-0.15158583454110403,-0.25974623181603174,-0.14883920821276586,
+"change after 100 years, best estimate [degC]",absolute_zero_kyoto,C1,unweighted,50,-0.43848153000528167,-0.4639974981546402,-0.377047671513124,-0.4986074699596926,-0.3265695873986591,-0.5054856592958624,-0.28633672269907867,
+"change after 200 years, best estimate [degC]",absolute_zero_kyoto,C1,unweighted,50,-0.6549664437770842,-0.6990780945528637,-0.5567742450670763,-0.7461747594855048,-0.47468757372010834,-0.7690108987418087,-0.4209264652295546,
+"change after 300 years, best estimate [degC]",absolute_zero_kyoto,C1,unweighted,50,-0.7311928123235703,-0.7952452904798768,-0.6298304030841048,-0.8552329888397997,-0.5308112076737663,-0.8822867491028525,-0.4880572828379544,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_kyoto,C1,unweighted,50,-0.0397322952747345,-0.04265386814420875,-0.03556984744288703,-0.04497004200111736,-0.030317166908220804,-0.051949246363206344,-0.029767841642553174,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_kyoto,C1,unweighted,50,-0.0469812441955913,-0.05306263782761314,-0.039132336323911485,-0.05732764062556353,-0.031004610576412895,-0.05909056880257349,-0.026982345364310524,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_kyoto,C1,unweighted,50,-0.027756019613959564,-0.03307847055521878,-0.024156785417686816,-0.03560245698148553,-0.018720107295296412,-0.03689208193258806,-0.017732582850889723,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_kyoto,C1,unweighted,50,-0.012934768741781077,-0.014443223584781995,-0.01124610927971927,-0.01607721770351583,-0.009371318898417736,-0.016609543561935426,-0.009155038270083328,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_kyoto,C1,unweighted,50,-0.007482135837728327,-0.008767724714495918,-0.006439593705264004,-0.00963957945054227,-0.0054275944016196525,-0.010015650499950757,-0.005338289791887457,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,29.0,25.0,32.0,22.0,35.0,19.0,36.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,51.0,48.0,56.0,45.0,65.0,38.0,69.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,72.0,68.0,82.0,65.0,93.0,58.0,106.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,93.0,88.0,106.0,82.0,135.0,78.0,175.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,114.0,107.0,152.0,100.0,238.0,100.0,329.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,156.0,138.0,257.0,124.0,inf,120.0,inf,5.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,33.0,30.0,37.0,25.0,42.0,22.0,45.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,55.0,51.0,60.0,46.0,69.0,39.0,75.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,76.0,72.0,86.0,66.0,96.0,58.0,104.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,95.0,90.0,111.0,85.0,124.0,79.0,138.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,115.0,110.0,144.0,102.0,169.0,98.0,213.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_kyoto,C1,unweighted,50,145.0,136.0,208.0,123.0,296.0,120.0,392.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_kyoto,C1,unweighted,50,-0.01936886527321552,-0.04101131450046186,-0.016717490824786102,-0.07504133771766315,-0.010198354991999566,-0.14036725326017907,-0.007918991825797361,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_kyoto,C1,unweighted,50,9.0,5.0,16.25,-0.5499999999999998,32.19999999999999,-3.0,46.0,
+"change after 50 years, best estimate [degC]",absolute_zero_kyoto,C2,unweighted,116,-0.2051547115499323,-0.21726718274029821,-0.19741723618724125,-0.23412007499824877,-0.18487438153136865,-0.2661263725974343,-0.16083856062455604,
+"change after 100 years, best estimate [degC]",absolute_zero_kyoto,C2,unweighted,116,-0.4465132436969064,-0.4848146418278867,-0.4099245098504154,-0.5189780152656815,-0.37777870690280735,-0.5535859953273425,-0.35003444552421575,
+"change after 200 years, best estimate [degC]",absolute_zero_kyoto,C2,unweighted,116,-0.66206516596404,-0.7132758857174354,-0.6002515242858367,-0.7806045413017273,-0.5491753715005789,-0.793471242893826,-0.526142423803156,
+"change after 300 years, best estimate [degC]",absolute_zero_kyoto,C2,unweighted,116,-0.7482830252159727,-0.7975918833505024,-0.6731852387840098,-0.8752340051260861,-0.6305564858696677,-0.9094371904026378,-0.5937393524430014,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_kyoto,C2,unweighted,116,-0.04103094230998646,-0.04345343654805964,-0.039483447237448246,-0.046824014999649756,-0.036974876306273725,-0.053225274519486866,-0.03216771212491121,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_kyoto,C2,unweighted,116,-0.049703279137611384,-0.052671645852652466,-0.0409399157220667,-0.05839785080064426,-0.03764281313527714,-0.0595864621075717,-0.03305553522976963,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_kyoto,C2,unweighted,116,-0.029810948534445318,-0.03223788711157712,-0.025605675984512685,-0.035772563788023855,-0.02385119849985296,-0.03727676489136435,-0.02053486108779907,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_kyoto,C2,unweighted,116,-0.013267188722437078,-0.014287859336896372,-0.01196501512419094,-0.01636661765250293,-0.011533919518644149,-0.016768907416950585,-0.010383084687319678,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_kyoto,C2,unweighted,116,-0.007392972165888006,-0.008118417181751944,-0.006962293250994249,-0.009756812927397811,-0.006614870916713369,-0.010129217668013134,-0.00606666369871659,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,26.0,24.0,29.0,22.0,31.0,20.0,34.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,49.0,46.0,51.0,43.0,54.0,38.0,60.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,71.0,66.0,73.0,63.0,80.0,56.0,87.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,91.0,85.0,98.0,80.0,108.0,75.0,116.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,112.0,103.0,131.0,97.0,159.0,91.0,178.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,152.0,132.0,200.0,116.0,262.0,109.0,312.0,0.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,30.0,27.0,34.0,25.0,40.0,24.0,41.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,52.0,48.0,56.0,45.0,62.0,43.0,67.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,74.0,69.0,77.0,63.0,84.0,60.0,92.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,94.0,87.0,99.0,81.0,108.0,76.0,119.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,115.0,106.0,124.0,98.0,139.0,93.0,159.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_kyoto,C2,unweighted,116,144.0,129.0,165.0,118.0,194.0,111.0,249.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_kyoto,C2,unweighted,116,-0.027630055492574412,-0.043244245377453916,-0.019701052795756874,-0.05716194212436673,-0.010843492367050872,-0.10511605306105187,-0.009016703475605459,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_kyoto,C2,unweighted,116,11.0,6.0,15.0,0.0,21.25,-2.0,35.0,
+"change after 50 years, best estimate [degC]",absolute_zero_kyoto,C3,unweighted,93,-0.19378894567489624,-0.21360511671413074,-0.17937170375477196,-0.22542921521446915,-0.16193952018564403,-0.25443689389662316,-0.14779130979017785,
+"change after 100 years, best estimate [degC]",absolute_zero_kyoto,C3,unweighted,93,-0.41819230534813623,-0.46449508992108435,-0.3874788934534246,-0.5094666101715781,-0.365717141194777,-0.5786390548402612,-0.32438141649419605,
+"change after 200 years, best estimate [degC]",absolute_zero_kyoto,C3,unweighted,93,-0.6152127737348729,-0.6974911987781525,-0.5757195299321954,-0.7732045384970577,-0.5447946109554984,-0.8365182822400874,-0.49177884242751374,
+"change after 300 years, best estimate [degC]",absolute_zero_kyoto,C3,unweighted,93,-0.694423025304621,-0.790662323886698,-0.6525333469564265,-0.8886066631837325,-0.6242219572717495,-0.9342020722952755,-0.5673135139725425,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_kyoto,C3,unweighted,93,-0.03875778913497925,-0.042721023342826146,-0.03587434075095439,-0.045085843042893835,-0.0323879040371288,-0.05088737877932463,-0.02955826195803557,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_kyoto,C3,unweighted,93,-0.041888037594881924,-0.05221323641863736,-0.040758029981092986,-0.060272104306654486,-0.03719187812371687,-0.0652632236480713,-0.033922248536890215,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_kyoto,C3,unweighted,93,-0.02660448659550063,-0.032907756892117584,-0.02601744857701388,-0.03688419526273554,-0.024261090321974307,-0.03888746825131502,-0.022416044365276,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_kyoto,C3,unweighted,93,-0.012395653941414553,-0.013818847049366357,-0.012117784131656983,-0.016657110127535728,-0.011654700365933492,-0.01736020554195751,-0.01122718236663125,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_kyoto,C3,unweighted,93,-0.007321569052609523,-0.007891106334599584,-0.007023923505436281,-0.009880111650987108,-0.006667839180339466,-0.010389156775041064,-0.0065901057286696044,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,28.0,25.0,31.0,23.0,35.0,23.0,36.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,52.0,47.0,55.0,45.0,60.0,42.0,66.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,73.0,70.0,79.0,64.0,84.0,57.0,94.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,96.0,89.0,104.0,81.0,110.0,73.0,128.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,125.0,107.0,141.0,97.0,161.0,89.0,211.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,186.0,136.0,228.0,115.0,269.0,104.0,362.0,0.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,34.0,31.0,37.0,27.0,44.0,26.0,49.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,55.0,52.0,61.0,48.0,70.0,46.0,79.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,76.0,73.0,86.0,69.0,94.0,63.0,107.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,98.0,92.0,110.0,85.0,118.0,78.0,135.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,122.0,112.0,135.0,102.0,154.0,92.0,177.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_kyoto,C3,unweighted,93,160.0,136.0,183.0,121.0,231.0,107.0,268.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_kyoto,C3,unweighted,93,-0.03150119022889575,-0.04295746304772119,-0.01705909859050414,-0.0696130947633222,-0.0066748564893549306,-0.08692946759137254,-0.0061478723179211325,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_kyoto,C3,unweighted,93,13.0,7.5,16.0,-2.0,25.0,-3.0,32.0,
+"change after 50 years, best estimate [degC]",absolute_zero_all,C1 to C3,unweighted,259,-0.16248266805302003,-0.18193361163139343,-0.14522725885564636,-0.19740186062726098,-0.1263117058710618,-0.22126242247494787,-0.09622888673435559,
+"change after 100 years, best estimate [degC]",absolute_zero_all,C1 to C3,unweighted,259,-0.3549296747554433,-0.37836476347663184,-0.32791570370847534,-0.41503955044529667,-0.2861913114786148,-0.5133730796250431,-0.1956736770543186,
+"change after 200 years, best estimate [degC]",absolute_zero_all,C1 to C3,unweighted,259,-0.5536775426431135,-0.5942514145916158,-0.5147249292243611,-0.6500533499500967,-0.4529687976295298,-0.7715451229702344,-0.31702600825916627,
+"change after 300 years, best estimate [degC]",absolute_zero_all,C1 to C3,unweighted,259,-0.6334627975117075,-0.6783093430779197,-0.5912702666087583,-0.7312050383199344,-0.5196176835081794,-0.8549058762463657,-0.36879359592090954,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_all,C1 to C3,unweighted,259,-0.032496533610604006,-0.03638672232627869,-0.02904545177112927,-0.0394803721254522,-0.02526234117421236,-0.04425248449498957,-0.01924577734687112,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_all,C1 to C3,unweighted,259,-0.03743702498349277,-0.042285895347595207,-0.03537569262764671,-0.04800526239655233,-0.027988821539011874,-0.05855973308736626,-0.017822791229594848,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_all,C1 to C3,unweighted,259,-0.026996095613999793,-0.0309332476420836,-0.024772289395332343,-0.03348406900059093,-0.021196968121962118,-0.037804236195304194,-0.014687448740005483,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_all,C1 to C3,unweighted,259,-0.012021342190829211,-0.012698870897293081,-0.011214031414552173,-0.014342658519744877,-0.010079771984707227,-0.01582304564389314,-0.007815301418304443,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_all,C1 to C3,unweighted,259,-0.006659862670031458,-0.007071663981134238,-0.0062836968085982605,-0.008207065815275373,-0.005524133850227701,-0.009061321887102992,-0.004449300603433093,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,32.0,28.0,37.0,25.0,43.0,24.0,51.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,61.0,55.0,65.0,51.0,73.0,47.0,103.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,87.0,82.0,93.0,75.0,105.0,65.0,181.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,112.0,105.0,122.0,97.0,152.0,82.0,391.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,155.0,135.0,186.0,119.0,266.0,98.0,inf,2.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,251.0,205.0,316.0,161.0,inf,116.0,inf,36.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,36.0,31.0,41.0,27.0,47.0,26.0,51.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,63.0,57.0,68.0,52.0,75.0,50.0,84.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,90.0,82.0,95.0,75.0,103.0,69.0,116.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,113.0,106.0,122.0,97.0,142.0,85.0,174.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,143.0,133.0,162.0,119.0,203.0,102.0,311.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_all,C1 to C3,unweighted,259,208.0,183.0,248.0,149.0,389.0,120.0,inf,12.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_all,C1 to C3,unweighted,259,-0.030676841735839844,-0.04478519342162385,-0.02024394273757929,-0.06777056293054062,-0.012063786116513264,-0.1459911303086714,-0.007765233516693115,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_all,C1 to C3,unweighted,259,11.0,6.0,15.0,-1.0999999999999996,25.099999999999994,-5.0,46.0,
+"change after 50 years, best estimate [degC]",absolute_zero_all,C1,unweighted,50,-0.14497179876674304,-0.1608158234845508,-0.13070291280746457,-0.18426572599194269,-0.11017850352959198,-0.1896764636039734,-0.09622888673435559,
+"change after 100 years, best estimate [degC]",absolute_zero_all,C1,unweighted,50,-0.3244409019296819,-0.35422683981331926,-0.28674729574810376,-0.3814734710888429,-0.27094608030535955,-0.3874036019498651,-0.1956736770543186,
+"change after 200 years, best estimate [degC]",absolute_zero_all,C1,unweighted,50,-0.5123271684754979,-0.5710996921089562,-0.45390407063744287,-0.6099325161088596,-0.41922968747940925,-0.6378568302501331,-0.31702600825916627,
+"change after 300 years, best estimate [degC]",absolute_zero_all,C1,unweighted,50,-0.5844424543055622,-0.6472407904538242,-0.5204417434605685,-0.6956578287211331,-0.4789361468770287,-0.722910065542568,-0.36879359592090954,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_all,C1,unweighted,50,-0.02899435975334861,-0.03216316469691016,-0.026140582561492917,-0.03685314519838853,-0.022035700705918395,-0.03793529272079468,-0.01924577734687112,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_all,C1,unweighted,50,-0.03661352937871759,-0.03953005116094244,-0.030777144432067888,-0.043498464904048226,-0.024030378352512014,-0.04583086967468261,-0.017822791229594848,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_all,C1,unweighted,50,-0.026616512374444436,-0.030218336934393096,-0.022928995029492805,-0.03256786024028605,-0.017686751999638303,-0.03401977799155498,-0.014687448740005483,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_all,C1,unweighted,50,-0.011091486974195996,-0.012277178195389834,-0.010116873952475465,-0.01398730397224427,-0.008595546700737701,-0.014501337571577611,-0.007815301418304443,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_all,C1,unweighted,50,-0.006120003082535489,-0.006764806807041161,-0.005560326711698009,-0.008016437752680346,-0.004830404899337071,-0.008184150945056569,-0.004449300603433093,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,36.0,30.0,40.0,27.0,47.0,27.0,51.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,66.0,61.0,73.0,55.0,78.0,53.0,103.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,94.0,88.0,105.0,80.0,111.0,80.0,181.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,123.0,110.0,152.0,104.0,177.0,103.0,391.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,189.0,146.0,261.0,130.0,391.0,128.0,inf,2.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,326.0,230.0,inf,183.0,inf,173.0,inf,17.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,40.0,34.0,44.0,30.0,48.0,26.0,50.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,67.0,63.0,72.0,56.0,79.0,54.0,82.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,95.0,90.0,100.0,80.0,113.0,80.0,116.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,121.0,112.0,134.0,105.0,158.0,104.0,174.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,166.0,140.0,203.0,131.0,268.0,129.0,311.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_all,C1,unweighted,50,256.0,202.0,389.0,175.0,inf,167.0,inf,12.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_all,C1,unweighted,50,-0.023723534562371085,-0.04714172672141684,-0.01872193948789086,-0.08141607560894702,-0.012819846380840685,-0.1459911303086714,-0.009822980924086067,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_all,C1,unweighted,50,9.0,5.0,16.25,-1.5499999999999998,32.19999999999999,-4.0,46.0,
+"change after 50 years, best estimate [degC]",absolute_zero_all,C2,unweighted,116,-0.1684519675644961,-0.18306038460948254,-0.1533279486677864,-0.19860654662955893,-0.1324418498711152,-0.2135022336786444,-0.12307981469414453,
+"change after 100 years, best estimate [degC]",absolute_zero_all,C2,unweighted,116,-0.3594989695332267,-0.382219901139086,-0.33796452663161536,-0.4140833514657888,-0.30528351461345504,-0.4578397680412641,-0.27530067617242987,
+"change after 200 years, best estimate [degC]",absolute_zero_all,C2,unweighted,116,-0.5578514798121019,-0.614249975843863,-0.5343802950598977,-0.6460740545933896,-0.4733921018513766,-0.6890590461817655,-0.4255340478637002,
+"change after 300 years, best estimate [degC]",absolute_zero_all,C2,unweighted,116,-0.6352507241747596,-0.6944020173766396,-0.6066742932254618,-0.731755663725463,-0.5417303822257301,-0.7781480713324114,-0.4915642440319062,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_all,C2,unweighted,116,-0.03369039351289922,-0.03661207692189651,-0.030665589733557277,-0.03972130932591179,-0.026488369974223044,-0.042700446735728884,-0.024615962938828905,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_all,C2,unweighted,116,-0.039028853448954494,-0.04262816499580037,-0.03529713099653072,-0.04806666902520441,-0.028488112579692474,-0.0488780747760426,-0.024516043337908654,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_all,C2,unweighted,116,-0.028937455740841937,-0.030937969413670635,-0.025195236368612803,-0.0332889732989398,-0.02191613736477766,-0.03473075140606274,-0.018623013929887258,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_all,C2,unweighted,116,-0.012074445594440802,-0.012672825428572556,-0.01135110719637437,-0.014327484098347745,-0.010507942465218642,-0.014682417566126049,-0.009632622111927381,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_all,C2,unweighted,116,-0.006686769967729392,-0.0070604945448311945,-0.006295375525951382,-0.008145668696273457,-0.0059233269230885965,-0.008591411872343586,-0.005474217913367529,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,31.0,27.0,36.0,25.0,41.0,24.0,44.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,59.0,55.0,64.0,51.0,69.0,48.0,72.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,84.0,80.0,91.0,74.0,99.0,69.0,111.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,111.0,104.0,116.0,97.0,140.0,89.0,172.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,154.0,131.0,168.0,120.0,236.0,108.0,321.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,249.0,189.0,285.0,159.0,inf,136.0,inf,12.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,33.0,30.0,40.0,27.0,45.0,26.0,47.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,60.0,55.0,66.0,51.0,72.0,50.0,74.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,87.0,80.0,92.0,75.0,97.0,70.0,104.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,112.0,105.0,117.0,96.0,130.0,90.0,142.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,142.0,130.0,150.0,118.0,197.0,109.0,203.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_all,C2,unweighted,116,208.0,171.0,227.0,149.0,322.0,134.0,343.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_all,C2,unweighted,116,-0.030868045308373282,-0.04544837366450913,-0.02262766794724899,-0.06154467030005026,-0.012481270865960514,-0.11027429862455895,-0.009891981428319707,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_all,C2,unweighted,116,11.0,6.0,15.0,-0.25,21.25,-3.0,35.0,
+"change after 50 years, best estimate [degC]",absolute_zero_all,C3,unweighted,93,-0.16334645314650098,-0.18647071990099817,-0.15042573755437672,-0.19644435319033532,-0.1313462896780534,-0.22126242247494787,-0.12417293678630492,
+"change after 100 years, best estimate [degC]",absolute_zero_all,C3,unweighted,93,-0.359427267854864,-0.3778517300432379,-0.33753741329366516,-0.4214825077490374,-0.31175662387501113,-0.5133730796250431,-0.2978722669861533,
+"change after 200 years, best estimate [degC]",absolute_zero_all,C3,unweighted,93,-0.5626645657149227,-0.5986758524721318,-0.519678841937672,-0.674180756373839,-0.477857631444931,-0.7715451229702344,-0.46520349383354187,
+"change after 300 years, best estimate [degC]",absolute_zero_all,C3,unweighted,93,-0.6406842361796987,-0.681126594543457,-0.5959303677082062,-0.7689904353835366,-0.5521687139164317,-0.8549058762463657,-0.5365835482423957,
+"rate 0 to 50 years, best estimate [degC per decade]",absolute_zero_all,C3,unweighted,93,-0.0326692906293002,-0.03729414398019963,-0.03008514751087534,-0.03928887063806706,-0.02626925793561068,-0.04425248449498957,-0.024834587357260983,
+"rate 50 to 100 years, best estimate [degC per decade]",absolute_zero_all,C3,unweighted,93,-0.03693001378666269,-0.04351326443932273,-0.03590564511039039,-0.050149225971915505,-0.030698595046997068,-0.05855973308736626,-0.02756380276246504,
+"rate 100 to 150 years, best estimate [degC per decade]",absolute_zero_all,C3,unweighted,93,-0.02585364580154419,-0.03150751048868354,-0.025127220153808593,-0.0354722984270616,-0.02255719336596403,-0.037804236195304194,-0.020514070445841016,
+"rate 150 to 200 years, best estimate [degC per decade]",absolute_zero_all,C3,unweighted,93,-0.012135695327411988,-0.012848547371951024,-0.011473585258830665,-0.014437441825866704,-0.0109718201377175,-0.01582304564389314,-0.010550929741425963,
+"rate 200 to 300 years, best estimate [degC per decade]",absolute_zero_all,C3,unweighted,93,-0.0068171430717815,-0.007280253009362653,-0.0065066546201705934,-0.008357931104573332,-0.006169841831380671,-0.009061321887102992,-0.006016363338990643,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,32.0,28.0,36.0,25.0,43.0,25.0,44.0,0.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,61.0,54.0,65.0,51.0,68.0,47.0,72.0,0.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,87.0,81.0,91.0,74.0,98.0,65.0,101.0,0.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,110.0,106.0,118.0,96.0,137.0,82.0,143.0,0.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,149.0,135.0,180.0,115.0,232.0,98.0,244.0,0.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,245.0,201.0,308.0,149.0,inf,116.0,inf,7.0
+"years to cool by 0.1 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,37.0,32.0,41.0,28.0,47.0,27.0,51.0,0.0
+"years to cool by 0.2 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,62.0,58.0,68.0,53.0,76.0,51.0,84.0,0.0
+"years to cool by 0.3 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,89.0,82.0,96.0,77.0,102.0,69.0,114.0,0.0
+"years to cool by 0.4 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,112.0,105.0,124.0,96.0,131.0,85.0,144.0,0.0
+"years to cool by 0.5 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,140.0,132.0,158.0,118.0,183.0,102.0,192.0,0.0
+"years to cool by 0.6 degC from the peak, best estimate",absolute_zero_all,C3,unweighted,93,198.0,183.0,239.0,147.0,304.0,120.0,312.0,0.0
+"change from the peak to the net zero GHG year, best estimate [degC]",absolute_zero_all,C3,unweighted,93,-0.033629645000804675,-0.04435819387435913,-0.018744577061046264,-0.07304145314476715,-0.00859520435333261,-0.08939604867588402,-0.007765233516693115,
+"years from the peak to the net zero GHG year, best estimate",absolute_zero_all,C3,unweighted,93,13.0,7.5,16.0,-4.0,25.0,-5.0,32.0,
+"change after 50 years, best estimate [degC]",net_zero_co2,C1 to C3,unweighted,259,0.0010219758207147267,-0.02477014335719019,0.03500389240004803,-0.05981159318577147,0.0720018023794348,-0.09383483908393164,0.11420905590057373,
+"change after 100 years, best estimate [degC]",net_zero_co2,C1 to C3,unweighted,259,0.039595977826552,0.005948993292721694,0.08112887360832904,-0.0600981891155242,0.14348821477456525,-0.11784377965060144,0.21979916637594055,
+"change after 200 years, best estimate [degC]",net_zero_co2,C1 to C3,unweighted,259,0.11499170823530702,0.07666841149330134,0.16195867278359155,-0.04775693579153586,0.28453447602011933,-0.14810466766357422,0.3950334624810652,
+"change after 300 years, best estimate [degC]",net_zero_co2,C1 to C3,unweighted,259,0.1989459883082998,0.14741841500455682,0.2559151866219261,-0.03519019376147884,0.4181652226231313,-0.16042313792488794,0.576009051366286,
+"rate 0 to 50 years, best estimate [degC per decade]",net_zero_co2,C1 to C3,unweighted,259,0.00020439516414294534,-0.004954028671438038,0.007000778480009606,-0.011962318637154294,0.014400360475886963,-0.01876696781678633,0.022841811180114746,
+"rate 50 to 100 years, best estimate [degC per decade]",net_zero_co2,C1 to C3,unweighted,259,0.007657607035203395,0.005536612055518408,0.009911826523867507,-0.00023164673285050547,0.015300212123177292,-0.006254997036673782,0.020144203576174656,
+"rate 100 to 150 years, best estimate [degC per decade]",net_zero_co2,C1 to C3,unweighted,259,0.008487970178777539,0.005924884839491395,0.010092766176570546,0.0010044571486386468,0.014897670529105445,-0.0034133726900274163,0.018937846747311672,
+"rate 150 to 200 years, best estimate [degC per decade]",net_zero_co2,C1 to C3,unweighted,259,0.008171387152238285,0.005373389070684265,0.009755044091831568,0.0011648947542364009,0.014223315499045607,-0.00198985880071465,0.018266171758825122,
+"rate 200 to 300 years, best estimate [degC per decade]",net_zero_co2,C1 to C3,unweighted,259,0.007742746309800574,0.004931271888993,0.009937073425813158,0.0012040150707418196,0.013779014890844155,-0.0010196431116624328,0.018369516459378333,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,57.0,inf,249.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.1 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,66.0,inf,31.0,inf,238.0
+"years to cool by 0.2 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,90.0,inf,251.0
+"years to cool by 0.3 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.4 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.5 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"years to cool by 0.6 degC from the peak, best estimate",net_zero_co2,C1 to C3,unweighted,259,inf,inf,inf,inf,inf,inf,inf,259.0
+"change from the peak to the net zero GHG year, best estimate [degC]",net_zero_co2,C1 to C3,unweighted,259,-0.2941611860737655,-0.3719517529913873,-0.21302886307239532,-0.6125130790652651,-0.11346176194422174,-0.7996138406522347,-0.07194526087154052,
+"years from the peak to the net zero GHG year, best estimate",net_zero_co2,C1 to C3,unweighted,259,-422.0,-429.5,-413.0,-444.0,11.099999999999994,-455.0,37.0,
+"change after 50 years, best estimate [degC]",net_zero_co2,C1,unweighted,50,0.0064772530035538955,-0.03191364488818432,0.055386532436717595,-0.07200074331326915,0.08310854191129861,-0.08692651987075806,0.11420905590057373,
+"change after 100 years, best estimate [degC]",net_zero_co2,C1,unweighted,50,0.04263019019907166,-0.01854409548369318,0.10385088351639835,-0.08745466660369536,0.16296388994563707,-0.11586544730446557,0.21979916637594055,
+"change after 200 years, best estimate [degC]",net_zero_co2,C1,unweighted,50,0.14235045693137433,0.03078969906676904,0.1751450435681777,-0.09709079292687504,0.3257311699065294,-0.14810466766357422,0.3950334624810652,
+"change after 300 years, best estimate [degC]",net_zero_co2,C1,unweighted,50,0.21715369549664587,0.09300008280710734,0.2575650824741883,-0.1054943176833065,0.504613356698643,-0.15316399660977442,0.576009051366286,
+"rate 0 to 50 years, best estimate [degC per decade]",net_zero_co2,C1,unweighted,50,0.0012954506007107792,-0.0063827289776368645,0.01107730648734352,-0.01440014866265383,0.016621708382259723,-0.01738530397415161,0.022841811180114746,
+"rate 50 to 100 years, best estimate [degC per decade]",net_zero_co2,C1,unweighted,50,0.008129392428831627,0.0027861156246878956,0.01006430306217887,-0.003947282650253991,0.016903247995810094,-0.006254997036673782,0.020144203576174656,
+"rate 100 to 150 years, best estimate [degC per decade]",net_zero_co2,C1,unweighted,50,0.007442845539613207,0.004541322317990365,0.01038224670020016,-0.0021082845059308282,0.016635978276079353,-0.0034133726900274163,0.018667441064661207,
+"rate 150 to 200 years, best estimate [degC per decade]",net_zero_co2,C1,unweighted,50,0.006279170513153087,0.004530687765641667,0.010600687427954253,-0.0011852207779884333,0.016061482266946276,-0.0017356471581892576,0.018266171758825122,
+"rate 200 to 300 years, best estimate [degC per decade]",net_zero_co2,C1,unweighted,50,0.006056902354413818,0.004325194656848913,0.010484889556061127,-0.0003428803519769163,0.01521964845332233,-0.0007131370631131339,0.018369516459378333,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,108.0,inf,71.0,inf,46.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.1 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,40.0,inf,31.0,inf,43.0
+"years to cool by 0.2 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,189.0,inf,90.0,inf,46.0
+"years to cool by 0.3 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.4 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.5 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"years to cool by 0.6 degC from the peak, best estimate",net_zero_co2,C1,unweighted,50,inf,inf,inf,inf,inf,inf,inf,50.0
+"change from the peak to the net zero GHG year, best estimate [degC]",net_zero_co2,C1,unweighted,50,-0.2670402617165536,-0.4042007040345307,-0.1980641482002808,-0.7141887742461581,-0.09694020111452445,-0.7996138406522347,-0.07731370492415002,
+"years from the peak to the net zero GHG year, best estimate",net_zero_co2,C1,unweighted,50,-427.0,-440.0,-412.5,-449.0,18.324999999999996,-455.0,37.0,
+"change after 50 years, best estimate [degC]",net_zero_co2,C2,unweighted,116,-0.003917512568560544,-0.023019640283151094,0.03919973156668932,-0.05688983879306092,0.06755817071958026,-0.09383483908393164,0.09752479466524988,
+"change after 100 years, best estimate [degC]",net_zero_co2,C2,unweighted,116,0.04267367449673737,0.004462487318298958,0.08588264611634344,-0.061508540402759215,0.1444099884141575,-0.11784377965060144,0.19427896087819874,
+"change after 200 years, best estimate [degC]",net_zero_co2,C2,unweighted,116,0.11789246580817475,0.07064966044642706,0.1840100301937624,-0.05090159177780157,0.29303184287114586,-0.1460470990701157,0.38382527503100317,
+"change after 300 years, best estimate [degC]",net_zero_co2,C2,unweighted,116,0.21107993071729475,0.14794615723870025,0.2790732912041925,-0.03790070251985039,0.4352949383583936,-0.16042313792488794,0.5508572134104642,
+"rate 0 to 50 years, best estimate [degC per decade]",net_zero_co2,C2,unweighted,116,-0.0007835025137121088,-0.004603928056630218,0.007839946313337865,-0.011377967758612184,0.01351163414391605,-0.01876696781678633,0.019504958933049977,
+"rate 50 to 100 years, best estimate [degC per decade]",net_zero_co2,C2,unweighted,116,0.008026422153819702,0.006051012873649592,0.010683203014460442,-0.0004842866550792357,0.01568687991662459,-0.0058592438697814934,0.01954837929118767,
+"rate 100 to 150 years, best estimate [degC per decade]",net_zero_co2,C2,unweighted,116,0.00940522930838844,0.006282499703493971,0.010741792754693454,0.000825765999880701,0.015836350755258036,-0.0031657316467978754,0.018937846747311672,
+"rate 150 to 200 years, best estimate [degC per decade]",net_zero_co2,C2,unweighted,116,0.009343199838291495,0.0055945065888491465,0.010401248119094153,0.0009580958973277765,0.015284431522542753,-0.00198985880071465,0.01820132082158872,
+"rate 200 to 300 years, best estimate [degC per decade]",net_zero_co2,C2,unweighted,116,0.009222085909409948,0.005379049750891606,0.010375600104982206,0.001110005920583565,0.014708945426073951,-0.0010196431116624328,0.01721065044403076,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,57.0,inf,111.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.1 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,59.0,inf,35.0,inf,108.0
+"years to cool by 0.2 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,115.0,inf,112.0
+"years to cool by 0.3 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.4 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.5 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"years to cool by 0.6 degC from the peak, best estimate",net_zero_co2,C2,unweighted,116,inf,inf,inf,inf,inf,inf,inf,116.0
+"change from the peak to the net zero GHG year, best estimate [degC]",net_zero_co2,C2,unweighted,116,-0.338639984979774,-0.3974220560807169,-0.23229708251628012,-0.6484583954919467,-0.10512964540358752,-0.7860319433790263,-0.07194526087154052,
+"years from the peak to the net zero GHG year, best estimate",net_zero_co2,C2,unweighted,116,-427.0,-432.0,-420.0,-442.5,10.0,-449.0,33.0,
+"change after 50 years, best estimate [degC]",net_zero_co2,C3,unweighted,93,0.0009236877614802186,-0.027343040162866705,0.023084402084350697,-0.03968599276109181,0.07153739820827129,-0.06604966250332922,0.09232667901299219,
+"change after 100 years, best estimate [degC]",net_zero_co2,C3,unweighted,93,0.029410611499439687,0.008702652020888046,0.06307637691497803,-0.03746439218521114,0.11881826790896323,-0.07446717132221559,0.14582766186107288,
+"change after 200 years, best estimate [degC]",net_zero_co2,C3,unweighted,93,0.10643455115231593,0.0796079581434076,0.1481387127529491,-0.01515475511550907,0.2075932871211656,-0.07968399199572473,0.2739934054287998,
+"change after 300 years, best estimate [degC]",net_zero_co2,C3,unweighted,93,0.1779731132767416,0.148315131664276,0.23259844021363674,0.008297790180553065,0.2927002018148249,-0.06530909646641125,0.3873792669989845,
+"rate 0 to 50 years, best estimate [degC per decade]",net_zero_co2,C3,unweighted,93,0.00018473755229604373,-0.005468608032573341,0.004616880416870139,-0.007937198552218363,0.014307479641654257,-0.013209932500665844,0.01846533580259844,
+"rate 50 to 100 years, best estimate [degC per decade]",net_zero_co2,C3,unweighted,93,0.0074598225680264415,0.005536489053206006,0.008468686450611496,0.0011843655326149486,0.010802334438670779,-0.0016316749832846922,0.014491638270291408,
+"rate 100 to 150 years, best estimate [degC per decade]",net_zero_co2,C3,unweighted,93,0.007103079015558423,0.005867688222364942,0.009072960506785965,0.001965516047044225,0.010431374419819228,-4.961165514858479e-05,0.013661714033647021,
+"rate 150 to 200 years, best estimate [degC per decade]",net_zero_co2,C3,unweighted,93,0.00649067163467405,0.005375061251900415,0.009233530001206835,0.0017274154316295222,0.0103502514145591,0.0005170616236600089,0.012531258843161818,
+"rate 200 to 300 years, best estimate [degC per decade]",net_zero_co2,C3,unweighted,93,0.006220805103128601,0.005100192806937476,0.009412774714556593,0.0019326433268460263,0.010486282110214237,0.0010175033049149794,0.011882371252233338,
+"years to cool by 0.1 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,382.0,inf,92.0
+"years to cool by 0.2 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.3 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.4 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.5 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.6 degC from the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.1 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,217.0,inf,36.0,inf,87.0
+"years to cool by 0.2 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.3 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.4 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.5 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"years to cool by 0.6 degC from the peak, best estimate",net_zero_co2,C3,unweighted,93,inf,inf,inf,inf,inf,inf,inf,93.0
+"change from the peak to the net zero GHG year, best estimate [degC]",net_zero_co2,C3,unweighted,93,-0.28103461861610424,-0.3385092453523115,-0.2133019702001051,-0.38148993614948157,-0.14199572404225677,-0.5339142752416206,-0.12621892130736145,
+"years from the peak to the net zero GHG year, best estimate",net_zero_co2,C3,unweighted,93,-415.0,-419.0,-410.0,-425.0,6.799999999999983,-430.0,21.0,
+"change after 50 years, absolute zero for all forcers minus absolute zero for the Kyoto gases, best estimate [degC]",absolute_zero_all minus absolute_zero_kyoto,C1 to C3,unweighted,259,0.03732167048887791,0.02457330443642375,0.046324106779965624,0.020219865712252504,0.06188479336825269,0.014701279726895278,0.09629930149425148,
+"change after 100 years, absolute zero for all forcers minus absolute zero for the Kyoto gases, best estimate [degC]",absolute_zero_all minus absolute_zero_kyoto,C1 to C3,unweighted,259,0.07940475507216016,0.04757263714616958,0.10236369750716467,0.04362436912276533,0.13618129518899047,0.026443302631378174,0.21384166045622421,
+"change after 200 years, absolute zero for all forcers minus absolute zero for the Kyoto gases, best estimate [degC]",absolute_zero_all minus absolute_zero_kyoto,C1 to C3,unweighted,259,0.08387960358099511,0.0548432997681878,0.11892714961008594,0.04746094887906854,0.1525232138958845,0.02230347015640949,0.2500610974701967,
+"change after 300 years, absolute zero for all forcers minus absolute zero for the Kyoto gases, best estimate [degC]",absolute_zero_all minus absolute_zero_kyoto,C1 to C3,unweighted,259,0.09140448949553759,0.05955365571108742,0.12982766262509615,0.051249228824268536,0.16825724406675868,0.023850278420881832,0.2665970596400174,

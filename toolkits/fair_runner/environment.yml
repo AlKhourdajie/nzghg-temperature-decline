@@ -1,0 +1,60 @@
+# The root notebooks (01 to 08) and the FaIR runner toolkit run in this environment.
+# It is built for the climate emulator FaIR v2.2.4 (Finite-amplitude Impulse Response model) with fair calibration
+# v1.6.1. An emulator is a simple climate model calibrated to the assessed climate response.
+# It mirrors the environment.yml of the snapshot of fair-calibrate v1.6.1, the code that produced the calibration.
+# Like that file, it has python 3.11.10, fair 2.2.4, aneris-iamc[units] 0.3.1 and the same scientific packages.
+# It differs from that file in two ways. A personal conda channel is dropped, since fair 2.2.4 is on conda-forge.
+# The fair_calibrate package itself ('-e .') is left out.
+# Added for this project: pyam, openscm-units, seaborn, cmcrameri, statsmodels, openpyxl, papermill, python-docx,
+# jupyter and psutil.
+# pandas is pinned below 3. With pandas 3.0.6, pyam 3.2.0 fails to display an IamDataFrame with metadata.
+# BLAS (basic linear algebra subprograms) is pinned to OpenBLAS. With MKL 2026.1 (another BLAS library) and
+# llvm-openmp 23.1.4, every multi-threaded BLAS call stops Python on Windows (code 0xc06d007f).
+# OPENBLAS_NUM_THREADS is set to 1 on activation. With one thread per logical core, OpenBLAS reserves about 2.6 GB
+# in every Python process that imports numpy on a 20-thread laptop.
+# Create with:  conda env create -f environment.yml
+name: nzghg-fair
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # --- as in the calibration snapshot ---
+  - python==3.11.10
+  - black
+  - fair==2.2.4
+  - flake8
+  - h5py
+  - isort
+  - matplotlib
+  - mscorefonts
+  - netCDF4
+  - numpy
+  - pandas<3
+  - pooch
+  - python-dotenv
+  - scikit-learn
+  - scipy
+  - scmdata
+  - tqdm
+  - xarray
+  - pip
+  # --- BLAS ---
+  - libblas=*=*openblas
+  - liblapack=*=*openblas
+  - libcblas=*=*openblas
+  # --- added for this project ---
+  - pyam
+  - openscm-units
+  - seaborn
+  - cmcrameri
+  - statsmodels
+  - openpyxl
+  - papermill
+  - python-docx
+  - jupyter
+  - ipykernel
+  - psutil
+  - pip:
+    - aneris-iamc[units]==0.3.1
+variables:
+  OPENBLAS_NUM_THREADS: "1"

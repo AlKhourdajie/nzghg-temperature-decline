@@ -1,0 +1,49 @@
+case,pathway set,reference,step [degC],pathways,"across pathways, median","across pathways, p25","across pathways, p75","across pathways, p5","across pathways, p95",pathways with a best estimate beyond the search,"typical pathway, p5","typical pathway, p17","typical pathway, p83","typical pathway, p95","pooled pairs, p5","pooled pairs, p17","pooled pairs, p50","pooled pairs, p83","pooled pairs, p95",share of pairs needing more than 400 years,simple arithmetic: step over the median rate of the first 100 years
+frozen,C1 to C3,the net zero GHG year,0.1,259,38.0,33.0,48.0,28.0,61.0,0,17.0,22.0,153.0,281.0,16.0,22.0,40.0,144.0,292.0,0.021027027027027027,46.3072185582395
+frozen,C1 to C3,the net zero GHG year,0.2,259,91.0,81.0,107.0,71.0,127.0,0,39.0,51.0,216.0,339.0,37.0,50.0,94.0,208.0,354.0,0.03546718146718147,92.614437116479
+frozen,C1 to C3,the net zero GHG year,0.3,259,154.0,132.0,175.0,113.0,210.0,0,63.0,87.0,279.0,392.0,63.0,87.0,152.0,276.0,inf,0.060332046332046335,138.92165567471847
+frozen,C1 to C3,the net zero GHG year,0.4,259,225.0,183.0,254.0,151.0,288.0,1,95.0,134.0,342.0,inf,93.0,129.0,211.0,347.0,inf,0.11003861003861004,185.228874232958
+frozen,C1 to C3,the net zero GHG year,0.5,259,289.0,237.0,329.0,190.0,388.0,10,131.0,186.0,inf,inf,126.0,175.0,272.0,inf,inf,0.1986872586872587,231.53609279119746
+frozen,C1 to C3,the net zero GHG year,0.6,259,348.0,291.0,inf,227.0,inf,80,173.0,251.0,inf,inf,162.0,222.0,334.0,inf,inf,0.33072586872586873,277.84331134943693
+frozen,C1 to C3,the peak,0.1,259,39.0,33.0,49.0,29.0,59.0,0,22.0,26.0,89.0,142.0,21.0,26.0,41.0,89.0,141.0,0.007073359073359074,46.3072185582395
+frozen,C1 to C3,the peak,0.2,259,82.0,73.0,96.0,63.0,118.0,0,39.0,49.0,159.0,230.0,37.0,48.0,86.0,153.0,239.0,0.01945945945945946,92.614437116479
+frozen,C1 to C3,the peak,0.3,259,135.0,121.0,149.0,106.0,181.0,0,59.0,79.0,224.0,320.0,58.0,78.0,133.0,219.0,357.0,0.040115830115830114,138.92165567471847
+frozen,C1 to C3,the peak,0.4,259,187.0,164.0,210.0,143.0,248.0,0,86.0,115.0,296.0,inf,84.0,115.0,183.0,293.0,inf,0.07566023166023166,185.228874232958
+frozen,C1 to C3,the peak,0.5,259,254.0,215.0,281.0,178.0,336.0,4,115.0,160.0,378.0,inf,115.0,157.0,237.0,382.0,inf,0.14233204633204632,231.53609279119746
+frozen,C1 to C3,the peak,0.6,259,314.0,262.0,367.0,214.0,inf,19,152.0,210.0,inf,inf,149.0,200.0,297.0,inf,inf,0.24857142857142858,277.84331134943693
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.1,259,27.0,25.0,30.0,22.0,35.0,0,16.0,19.0,53.0,100.0,15.0,19.0,28.0,54.0,100.0,0.007876447876447876,22.918892738660464
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.2,259,50.0,47.0,53.0,44.0,60.0,0,31.0,36.0,82.0,135.0,29.0,36.0,50.0,81.0,136.0,0.012965250965250965,45.83778547732093
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.3,259,72.0,68.0,76.0,63.0,84.0,0,45.0,53.0,105.0,203.0,44.0,53.0,72.0,105.0,206.0,0.022795366795366794,68.75667821598138
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.4,259,93.0,87.0,100.0,81.0,111.0,0,59.0,71.0,138.0,279.0,58.0,70.0,94.0,145.0,323.0,0.037420849420849424,91.67557095464186
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.5,259,117.0,106.0,134.0,99.0,168.0,0,74.0,88.0,216.0,inf,73.0,87.0,118.0,228.0,inf,0.07893436293436293,114.59446369330232
+absolute_zero_kyoto,C1 to C3,the net zero GHG year,0.6,259,167.0,134.0,208.0,120.0,289.0,5,88.0,105.0,363.0,inf,87.0,104.0,166.0,inf,inf,0.1707953667953668,137.51335643196276
+absolute_zero_kyoto,C1 to C3,the peak,0.1,259,32.0,29.0,35.0,25.0,43.0,0,22.0,25.0,46.0,59.0,20.0,24.0,33.0,47.0,61.0,0.005158301158301158,22.918892738660464
+absolute_zero_kyoto,C1 to C3,the peak,0.2,259,54.0,50.0,58.0,45.0,69.0,0,36.0,42.0,74.0,92.0,34.0,41.0,55.0,75.0,97.0,0.009575289575289575,45.83778547732093
+absolute_zero_kyoto,C1 to C3,the peak,0.3,259,75.0,71.0,80.0,64.0,93.0,0,49.0,57.0,100.0,136.0,48.0,57.0,76.0,101.0,147.0,0.017011583011583013,68.75667821598138
+absolute_zero_kyoto,C1 to C3,the peak,0.4,259,96.0,90.0,103.0,83.0,118.0,0,63.0,74.0,128.0,219.0,61.0,74.0,96.0,133.0,245.0,0.02952895752895753,91.67557095464186
+absolute_zero_kyoto,C1 to C3,the peak,0.5,259,118.0,109.0,129.0,101.0,154.0,0,76.0,91.0,186.0,402.0,75.0,90.0,118.0,193.0,inf,0.05894980694980695,114.59446369330232
+absolute_zero_kyoto,C1 to C3,the peak,0.6,259,148.0,132.0,170.0,122.0,233.0,0,90.0,108.0,292.0,inf,89.0,107.0,149.0,306.0,inf,0.12126640926640926,137.51335643196276
+absolute_zero_all,C1 to C3,the net zero GHG year,0.1,259,32.0,28.0,37.0,25.0,43.0,0,17.0,21.0,72.0,146.0,16.0,20.0,33.0,76.0,164.0,0.022378378378378378,28.174595451592733
+absolute_zero_all,C1 to C3,the net zero GHG year,0.2,259,61.0,55.0,65.0,51.0,73.0,0,34.0,42.0,104.0,235.0,33.0,41.0,61.0,108.0,267.0,0.03608494208494208,56.349190903185466
+absolute_zero_all,C1 to C3,the net zero GHG year,0.3,259,87.0,82.0,93.0,75.0,105.0,0,52.0,63.0,143.0,396.0,50.0,62.0,87.0,152.0,inf,0.05932046332046332,84.5237863547782
+absolute_zero_all,C1 to C3,the net zero GHG year,0.4,259,112.0,105.0,122.0,97.0,152.0,0,70.0,84.0,222.0,inf,68.0,83.0,113.0,242.0,inf,0.10162934362934363,112.69838180637093
+absolute_zero_all,C1 to C3,the net zero GHG year,0.5,259,155.0,135.0,186.0,119.0,266.0,2,87.0,105.0,389.0,inf,86.0,103.0,158.0,inf,inf,0.1874131274131274,140.87297725796367
+absolute_zero_all,C1 to C3,the net zero GHG year,0.6,259,251.0,205.0,316.0,161.0,inf,36,105.0,130.0,inf,inf,103.0,128.0,254.0,inf,inf,0.3466100386100386,169.0475727095564
+absolute_zero_all,C1 to C3,the peak,0.1,259,36.0,31.0,41.0,27.0,47.0,0,22.0,26.0,57.0,77.0,21.0,26.0,37.0,57.0,80.0,0.012895752895752895,28.174595451592733
+absolute_zero_all,C1 to C3,the peak,0.2,259,63.0,57.0,68.0,52.0,75.0,0,38.0,45.0,91.0,127.0,36.0,45.0,64.0,91.0,146.0,0.024455598455598457,56.349190903185466
+absolute_zero_all,C1 to C3,the peak,0.3,259,90.0,82.0,95.0,75.0,103.0,0,54.0,65.0,125.0,258.0,52.0,65.0,89.0,128.0,305.0,0.04413899613899614,84.5237863547782
+absolute_zero_all,C1 to C3,the peak,0.4,259,113.0,106.0,122.0,97.0,142.0,0,71.0,85.0,186.0,inf,70.0,85.0,114.0,194.0,inf,0.07835521235521235,112.69838180637093
+absolute_zero_all,C1 to C3,the peak,0.5,259,143.0,133.0,162.0,119.0,203.0,0,88.0,107.0,299.0,inf,87.0,105.0,145.0,327.0,inf,0.1430965250965251,140.87297725796367
+absolute_zero_all,C1 to C3,the peak,0.6,259,208.0,183.0,248.0,149.0,389.0,12,107.0,128.0,inf,inf,105.0,127.0,209.0,inf,inf,0.26635521235521237,169.0475727095564
+net_zero_co2,C1 to C3,the net zero GHG year,0.1,259,inf,inf,inf,inf,inf,249,40.0,inf,inf,inf,30.0,265.0,inf,inf,inf,0.8277374517374517,inf
+net_zero_co2,C1 to C3,the net zero GHG year,0.2,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9543243243243243,inf
+net_zero_co2,C1 to C3,the net zero GHG year,0.3,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9891274131274131,inf
+net_zero_co2,C1 to C3,the net zero GHG year,0.4,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9975598455598456,inf
+net_zero_co2,C1 to C3,the net zero GHG year,0.5,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9993667953667954,inf
+net_zero_co2,C1 to C3,the net zero GHG year,0.6,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9997837837837837,inf
+net_zero_co2,C1 to C3,the peak,0.1,259,inf,inf,inf,66.0,inf,238,28.0,239.0,inf,inf,25.0,61.0,inf,inf,inf,0.7971505791505792,inf
+net_zero_co2,C1 to C3,the peak,0.2,259,inf,inf,inf,inf,inf,251,80.0,inf,inf,inf,53.0,inf,inf,inf,inf,0.8782548262548262,inf
+net_zero_co2,C1 to C3,the peak,0.3,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9526949806949807,inf
+net_zero_co2,C1 to C3,the peak,0.4,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.987073359073359,inf
+net_zero_co2,C1 to C3,the peak,0.5,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9965945945945945,inf
+net_zero_co2,C1 to C3,the peak,0.6,259,inf,inf,inf,inf,inf,259,inf,inf,inf,inf,inf,inf,inf,inf,inf,0.9991119691119691,inf
